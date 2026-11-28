@@ -2,25 +2,19 @@
   "symbol": "INFY.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:10:18.130421",
-  "last_update": "2026-11-26T23:22:46.427407",
-  "total_rows": 18396,
+  "last_update": "2026-11-28T21:54:37.274657",
+  "total_rows": 18544,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-11-25 15:25:00+05:30"
+    "end": "2026-11-27 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-26T23:22:46.427433",
+    "last_validated": "2026-11-28T21:54:37.274664",
     "issues_count": 11,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-17T15:36:54.658865",
-      "rows_added": 75,
-      "total_rows": 8715,
-      "success": true
-    },
     {
       "timestamp": "2026-05-19T17:26:05.115502",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-26T23:22:46.427437",
       "rows_added": 73,
       "total_rows": 18396,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-28T21:54:37.274667",
+      "rows_added": 148,
+      "total_rows": 18544,
       "success": true
     }
   ]

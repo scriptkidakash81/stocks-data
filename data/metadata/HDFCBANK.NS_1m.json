@@ -2,25 +2,19 @@
   "symbol": "HDFCBANK.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:10:13.951945",
-  "last_update": "2026-11-26T23:22:39.041727",
-  "total_rows": 72479,
+  "last_update": "2026-11-28T21:54:31.163423",
+  "total_rows": 73203,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-11-25 15:29:00+05:30"
+    "end": "2026-11-27 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-26T23:22:39.041733",
-    "issues_count": 36,
+    "last_validated": "2026-11-28T21:54:31.163430",
+    "issues_count": 38,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-17T15:36:49.567615",
-      "rows_added": 375,
-      "total_rows": 24440,
-      "success": true
-    },
     {
       "timestamp": "2026-05-19T17:26:00.151780",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-26T23:22:39.041736",
       "rows_added": 362,
       "total_rows": 72479,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-28T21:54:31.163432",
+      "rows_added": 724,
+      "total_rows": 73203,
       "success": true
     }
   ]
