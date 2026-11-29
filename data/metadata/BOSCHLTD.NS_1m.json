@@ -2,25 +2,19 @@
   "symbol": "BOSCHLTD.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:32:10.886672",
-  "last_update": "2026-11-27T23:08:45.685678",
-  "total_rows": 71511,
+  "last_update": "2026-11-29T22:43:54.891759",
+  "total_rows": 71871,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-11-26 15:28:00+05:30"
+    "end": "2026-11-27 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:08:45.685682",
-    "issues_count": 148,
+    "last_validated": "2026-11-29T22:43:54.891763",
+    "issues_count": 149,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-22T16:49:39.774262",
-      "rows_added": 733,
-      "total_rows": 25383,
-      "success": true
-    },
     {
       "timestamp": "2026-05-24T15:49:12.197467",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:08:45.685702",
       "rows_added": 357,
       "total_rows": 71511,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:43:54.891765",
+      "rows_added": 360,
+      "total_rows": 71871,
       "success": true
     }
   ]

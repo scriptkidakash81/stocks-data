@@ -2,25 +2,19 @@
   "symbol": "BERGEPAINT.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:19:12.435423",
-  "last_update": "2026-11-27T23:07:31.125064",
-  "total_rows": 73348,
+  "last_update": "2026-11-29T22:42:41.107865",
+  "total_rows": 73697,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-11-26 15:29:00+05:30"
+    "end": "2026-11-27 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:07:31.125068",
-    "issues_count": 58,
+    "last_validated": "2026-11-29T22:42:41.107869",
+    "issues_count": 61,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-22T16:48:01.127283",
-      "rows_added": 750,
-      "total_rows": 25768,
-      "success": true
-    },
     {
       "timestamp": "2026-05-24T15:47:31.384324",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:07:31.125070",
       "rows_added": 375,
       "total_rows": 73348,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:42:41.107870",
+      "rows_added": 349,
+      "total_rows": 73697,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "DMART.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:38:41.017455",
-  "last_update": "2026-11-27T23:15:56.289236",
-  "total_rows": 18450,
+  "last_update": "2026-11-29T22:51:03.664991",
+  "total_rows": 18523,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-11-26 15:25:00+05:30"
+    "end": "2026-11-27 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:15:56.289241",
-    "issues_count": 14,
+    "last_validated": "2026-11-29T22:51:03.664995",
+    "issues_count": 15,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-28T18:02:26.033611",
-      "rows_added": 150,
-      "total_rows": 9314,
-      "success": true
-    },
     {
       "timestamp": "2026-05-30T15:57:22.510813",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:15:56.289242",
       "rows_added": 74,
       "total_rows": 18450,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:51:03.664997",
+      "rows_added": 73,
+      "total_rows": 18523,
       "success": true
     }
   ]

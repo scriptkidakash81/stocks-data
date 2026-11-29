@@ -2,25 +2,19 @@
   "symbol": "ATUL.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:43:42.266472",
-  "last_update": "2026-11-27T23:16:39.639599",
-  "total_rows": 18500,
+  "last_update": "2026-11-29T22:51:46.844752",
+  "total_rows": 18575,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-11-26 15:25:00+05:30"
+    "end": "2026-11-27 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:16:39.639603",
+    "last_validated": "2026-11-29T22:51:46.844756",
     "issues_count": 9,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-28T18:03:05.234322",
-      "rows_added": 150,
-      "total_rows": 9238,
-      "success": true
-    },
     {
       "timestamp": "2026-05-30T15:57:58.884277",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:16:39.639605",
       "rows_added": 75,
       "total_rows": 18500,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:51:46.844757",
+      "rows_added": 75,
+      "total_rows": 18575,
       "success": true
     }
   ]

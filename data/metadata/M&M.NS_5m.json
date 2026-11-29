@@ -2,25 +2,19 @@
   "symbol": "M&M.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:15:38.033526",
-  "last_update": "2026-11-27T23:02:14.753743",
-  "total_rows": 18467,
+  "last_update": "2026-11-29T22:36:48.767253",
+  "total_rows": 18540,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-11-26 15:25:00+05:30"
+    "end": "2026-11-27 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:02:14.753749",
-    "issues_count": 10,
+    "last_validated": "2026-11-29T22:36:48.767258",
+    "issues_count": 11,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-19T17:27:32.613588",
-      "rows_added": 75,
-      "total_rows": 8789,
-      "success": true
-    },
     {
       "timestamp": "2026-05-20T17:40:46.590651",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:02:14.753751",
       "rows_added": 73,
       "total_rows": 18467,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:36:48.767261",
+      "rows_added": 73,
+      "total_rows": 18540,
       "success": true
     }
   ]

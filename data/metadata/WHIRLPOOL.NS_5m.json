@@ -2,25 +2,19 @@
   "symbol": "WHIRLPOOL.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:38:22.945099",
-  "last_update": "2026-11-27T23:15:30.142927",
-  "total_rows": 18609,
+  "last_update": "2026-11-29T22:50:37.709471",
+  "total_rows": 18684,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-11-26 15:25:00+05:30"
+    "end": "2026-11-27 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:15:30.142932",
+    "last_validated": "2026-11-29T22:50:37.709477",
     "issues_count": 4,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-28T18:02:02.579179",
-      "rows_added": 150,
-      "total_rows": 9313,
-      "success": true
-    },
     {
       "timestamp": "2026-05-30T15:57:00.650229",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:15:30.142934",
       "rows_added": 75,
       "total_rows": 18609,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:50:37.709479",
+      "rows_added": 75,
+      "total_rows": 18684,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "NMDC.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:33:18.358010",
-  "last_update": "2026-11-27T23:10:22.939539",
-  "total_rows": 18474,
+  "last_update": "2026-11-29T22:45:31.638533",
+  "total_rows": 18548,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-11-26 15:25:00+05:30"
+    "end": "2026-11-27 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:10:22.939544",
+    "last_validated": "2026-11-29T22:45:31.638538",
     "issues_count": 9,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-28T17:57:03.452100",
-      "rows_added": 150,
-      "total_rows": 9314,
-      "success": true
-    },
     {
       "timestamp": "2026-05-30T15:52:07.562211",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:10:22.939546",
       "rows_added": 74,
       "total_rows": 18474,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:45:31.638540",
+      "rows_added": 74,
+      "total_rows": 18548,
       "success": true
     }
   ]

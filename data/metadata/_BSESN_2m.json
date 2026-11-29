@@ -2,25 +2,19 @@
   "symbol": "^BSESN",
   "interval": "2m",
   "created_at": "2026-02-14T16:13:07.187967",
-  "last_update": "2026-11-27T23:20:32.613536",
-  "total_rows": 41000,
+  "last_update": "2026-11-29T22:55:03.269854",
+  "total_rows": 41188,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-11-26 15:29:00+05:30"
+    "end": "2026-11-27 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:20:32.613541",
+    "last_validated": "2026-11-29T22:55:03.269859",
     "issues_count": 5,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-24T15:59:53.478248",
-      "rows_added": 188,
-      "total_rows": 17136,
-      "success": true
-    },
     {
       "timestamp": "2026-05-26T18:01:20.712014",
       "rows_added": 188,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:20:32.613543",
       "rows_added": 188,
       "total_rows": 41000,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:55:03.269860",
+      "rows_added": 188,
+      "total_rows": 41188,
       "success": true
     }
   ]

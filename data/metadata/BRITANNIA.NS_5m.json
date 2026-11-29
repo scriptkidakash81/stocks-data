@@ -2,25 +2,19 @@
   "symbol": "BRITANNIA.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:17:55.402598",
-  "last_update": "2026-11-27T23:03:11.061103",
-  "total_rows": 18450,
+  "last_update": "2026-11-29T22:37:45.008924",
+  "total_rows": 18523,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-11-26 15:25:00+05:30"
+    "end": "2026-11-27 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:03:11.061107",
-    "issues_count": 19,
+    "last_validated": "2026-11-29T22:37:45.008929",
+    "issues_count": 20,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-22T16:46:53.456760",
-      "rows_added": 150,
-      "total_rows": 9014,
-      "success": true
-    },
     {
       "timestamp": "2026-05-24T15:46:22.922716",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:03:11.061109",
       "rows_added": 73,
       "total_rows": 18450,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:37:45.008931",
+      "rows_added": 73,
+      "total_rows": 18523,
       "success": true
     }
   ]

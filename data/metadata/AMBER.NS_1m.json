@@ -2,25 +2,19 @@
   "symbol": "AMBER.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:38:18.800638",
-  "last_update": "2026-11-27T23:15:24.559721",
-  "total_rows": 72683,
+  "last_update": "2026-11-29T22:50:32.178409",
+  "total_rows": 73042,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-11-26 15:28:00+05:30"
+    "end": "2026-11-27 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:15:24.559726",
-    "issues_count": 43,
+    "last_validated": "2026-11-29T22:50:32.178413",
+    "issues_count": 44,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-28T18:01:57.502029",
-      "rows_added": 750,
-      "total_rows": 27429,
-      "success": true
-    },
     {
       "timestamp": "2026-05-30T15:56:56.035522",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:15:24.559728",
       "rows_added": 361,
       "total_rows": 72683,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:50:32.178415",
+      "rows_added": 359,
+      "total_rows": 73042,
       "success": true
     }
   ]

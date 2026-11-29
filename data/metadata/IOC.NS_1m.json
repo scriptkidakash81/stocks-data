@@ -2,25 +2,19 @@
   "symbol": "IOC.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:23:38.880202",
-  "last_update": "2026-11-27T23:08:06.420385",
-  "total_rows": 72844,
+  "last_update": "2026-11-29T22:43:16.038297",
+  "total_rows": 73206,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-11-26 15:28:00+05:30"
+    "end": "2026-11-27 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-27T23:08:06.420389",
-    "issues_count": 37,
+    "last_validated": "2026-11-29T22:43:16.038303",
+    "issues_count": 38,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-22T16:49:07.276249",
-      "rows_added": 750,
-      "total_rows": 25941,
-      "success": true
-    },
     {
       "timestamp": "2026-05-24T15:48:39.045850",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-27T23:08:06.420391",
       "rows_added": 362,
       "total_rows": 72844,
+      "success": true
+    },
+    {
+      "timestamp": "2026-11-29T22:43:16.038304",
+      "rows_added": 362,
+      "total_rows": 73206,
       "success": true
     }
   ]
