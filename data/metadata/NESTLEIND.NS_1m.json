@@ -2,25 +2,19 @@
   "symbol": "NESTLEIND.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:11:08.753152",
-  "last_update": "2026-11-29T22:36:21.293788",
-  "total_rows": 73193,
+  "last_update": "2026-12-01T05:07:03.653509",
+  "total_rows": 73555,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-11-27 15:29:00+05:30"
+    "end": "2026-11-30 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-29T22:36:21.293792",
-    "issues_count": 38,
+    "last_validated": "2026-12-01T05:07:03.653516",
+    "issues_count": 39,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-20T17:40:23.504692",
-      "rows_added": 375,
-      "total_rows": 25190,
-      "success": true
-    },
     {
       "timestamp": "2026-05-22T16:45:43.788456",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-29T22:36:21.293794",
       "rows_added": 362,
       "total_rows": 73193,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T05:07:03.653519",
+      "rows_added": 362,
+      "total_rows": 73555,
       "success": true
     }
   ]

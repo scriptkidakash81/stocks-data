@@ -2,25 +2,19 @@
   "symbol": "TCS.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:10:11.621938",
-  "last_update": "2026-11-28T21:54:27.425685",
-  "total_rows": 40642,
+  "last_update": "2026-12-01T05:04:02.710433",
+  "total_rows": 40823,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-11-27 15:29:00+05:30"
+    "end": "2026-11-30 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-28T21:54:27.425692",
-    "issues_count": 37,
+    "last_validated": "2026-12-01T05:04:02.710443",
+    "issues_count": 38,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-19T17:25:57.126392",
-      "rows_added": 188,
-      "total_rows": 16383,
-      "success": true
-    },
     {
       "timestamp": "2026-05-20T17:39:14.831440",
       "rows_added": 188,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-28T21:54:27.425695",
       "rows_added": 363,
       "total_rows": 40642,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T05:04:02.710447",
+      "rows_added": 181,
+      "total_rows": 40823,
       "success": true
     }
   ]

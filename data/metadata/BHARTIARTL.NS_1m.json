@@ -2,25 +2,19 @@
   "symbol": "BHARTIARTL.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:10:32.066965",
-  "last_update": "2026-11-28T21:54:59.306300",
-  "total_rows": 73191,
+  "last_update": "2026-12-01T05:04:41.943101",
+  "total_rows": 73553,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-11-27 15:29:00+05:30"
+    "end": "2026-11-30 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-28T21:54:59.306307",
-    "issues_count": 38,
+    "last_validated": "2026-12-01T05:04:41.943108",
+    "issues_count": 39,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-19T17:26:22.853761",
-      "rows_added": 375,
-      "total_rows": 24816,
-      "success": true
-    },
     {
       "timestamp": "2026-05-20T17:39:39.807620",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-28T21:54:59.306310",
       "rows_added": 723,
       "total_rows": 73191,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T05:04:41.943111",
+      "rows_added": 362,
+      "total_rows": 73553,
       "success": true
     }
   ]

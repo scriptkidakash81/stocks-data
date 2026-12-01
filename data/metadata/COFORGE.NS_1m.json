@@ -2,25 +2,19 @@
   "symbol": "COFORGE.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:37:27.697382",
-  "last_update": "2026-11-29T22:49:18.836451",
-  "total_rows": 73199,
+  "last_update": "2026-12-01T05:32:12.018190",
+  "total_rows": 73561,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-11-27 15:29:00+05:30"
+    "end": "2026-11-30 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-29T22:49:18.836456",
-    "issues_count": 38,
+    "last_validated": "2026-12-01T05:32:12.018196",
+    "issues_count": 39,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-30T15:55:53.810681",
-      "rows_added": 375,
-      "total_rows": 27816,
-      "success": true
-    },
     {
       "timestamp": "2026-06-02T00:05:17.278541",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-29T22:49:18.836458",
       "rows_added": 362,
       "total_rows": 73199,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T05:32:12.018199",
+      "rows_added": 362,
+      "total_rows": 73561,
       "success": true
     }
   ]

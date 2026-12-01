@@ -2,25 +2,19 @@
   "symbol": "BEL.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:43:28.541219",
-  "last_update": "2026-11-29T22:51:38.049276",
-  "total_rows": 40653,
+  "last_update": "2026-12-01T05:44:22.307914",
+  "total_rows": 40835,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-11-27 15:29:00+05:30"
+    "end": "2026-11-30 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-11-29T22:51:38.049281",
-    "issues_count": 36,
+    "last_validated": "2026-12-01T05:44:22.307923",
+    "issues_count": 37,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-30T15:57:51.489731",
-      "rows_added": 188,
-      "total_rows": 17886,
-      "success": true
-    },
     {
       "timestamp": "2026-06-02T00:07:15.240111",
       "rows_added": 188,
@@ -613,6 +607,12 @@
       "timestamp": "2026-11-29T22:51:38.049283",
       "rows_added": 182,
       "total_rows": 40653,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-01T05:44:22.307927",
+      "rows_added": 182,
+      "total_rows": 40835,
       "success": true
     }
   ]
