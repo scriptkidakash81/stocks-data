@@ -2,25 +2,19 @@
   "symbol": "VBL.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:48:04.623964",
-  "last_update": "2026-12-01T05:46:15.467315",
-  "total_rows": 6250,
+  "last_update": "2026-12-02T13:00:35.359366",
+  "total_rows": 6275,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-11-30 15:15:00+05:30"
+    "end": "2026-12-01 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-01T05:46:15.467321",
+    "last_validated": "2026-12-02T13:00:35.359373",
     "issues_count": 1,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-02T00:08:18.151272",
-      "rows_added": 25,
-      "total_rows": 3156,
-      "success": true
-    },
     {
       "timestamp": "2026-06-03T18:48:35.789235",
       "rows_added": 25,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-01T05:46:15.467323",
       "rows_added": 25,
       "total_rows": 6250,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-02T13:00:35.359376",
+      "rows_added": 25,
+      "total_rows": 6275,
       "success": true
     }
   ]

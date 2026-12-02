@@ -2,25 +2,19 @@
   "symbol": "BAJAJFINSV.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:15:41.591713",
-  "last_update": "2026-12-01T05:08:20.557723",
-  "total_rows": 73552,
+  "last_update": "2026-12-02T12:43:21.060278",
+  "total_rows": 73913,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-11-30 15:29:00+05:30"
+    "end": "2026-12-01 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-01T05:08:20.557732",
-    "issues_count": 38,
+    "last_validated": "2026-12-02T12:43:21.060286",
+    "issues_count": 39,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-22T16:46:08.976013",
-      "rows_added": 750,
-      "total_rows": 25941,
-      "success": true
-    },
     {
       "timestamp": "2026-05-24T15:45:37.854349",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-01T05:08:20.557735",
       "rows_added": 362,
       "total_rows": 73552,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-02T12:43:21.060289",
+      "rows_added": 361,
+      "total_rows": 73913,
       "success": true
     }
   ]

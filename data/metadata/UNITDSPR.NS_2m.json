@@ -2,25 +2,19 @@
   "symbol": "UNITDSPR.NS",
   "interval": "2m",
   "created_at": "2026-02-14T18:10:47.840939",
-  "last_update": "2026-12-01T05:22:42.633200",
-  "total_rows": 40816,
+  "last_update": "2026-12-02T12:50:19.355752",
+  "total_rows": 40998,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-11-30 15:29:00+05:30"
+    "end": "2026-12-01 15:27:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-01T05:22:42.633207",
-    "issues_count": 38,
+    "last_validated": "2026-12-02T12:50:19.355760",
+    "issues_count": 39,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-26T17:50:20.201574",
-      "rows_added": 188,
-      "total_rows": 17322,
-      "success": true
-    },
     {
       "timestamp": "2026-05-28T17:55:16.711225",
       "rows_added": 376,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-01T05:22:42.633210",
       "rows_added": 182,
       "total_rows": 40816,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-02T12:50:19.355763",
+      "rows_added": 182,
+      "total_rows": 40998,
       "success": true
     }
   ]
