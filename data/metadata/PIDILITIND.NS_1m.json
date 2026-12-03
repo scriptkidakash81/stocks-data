@@ -2,25 +2,19 @@
   "symbol": "PIDILITIND.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:19:09.377993",
-  "last_update": "2026-12-02T12:49:07.011696",
-  "total_rows": 73904,
+  "last_update": "2026-12-03T17:08:47.873958",
+  "total_rows": 74266,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-01 15:28:00+05:30"
+    "end": "2026-12-02 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-02T12:49:07.011703",
-    "issues_count": 40,
+    "last_validated": "2026-12-03T17:08:47.873971",
+    "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-28T17:53:48.679848",
-      "rows_added": 750,
-      "total_rows": 27436,
-      "success": true
-    },
     {
       "timestamp": "2026-05-30T15:49:38.927296",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-02T12:49:07.011707",
       "rows_added": 362,
       "total_rows": 73904,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-03T17:08:47.873975",
+      "rows_added": 362,
+      "total_rows": 74266,
       "success": true
     }
   ]

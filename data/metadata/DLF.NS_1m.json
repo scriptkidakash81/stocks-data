@@ -2,25 +2,19 @@
   "symbol": "DLF.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:19:06.422337",
-  "last_update": "2026-12-02T12:49:01.517796",
-  "total_rows": 73912,
+  "last_update": "2026-12-03T17:08:42.193212",
+  "total_rows": 74274,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-01 15:28:00+05:30"
+    "end": "2026-12-02 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-02T12:49:01.517803",
-    "issues_count": 40,
+    "last_validated": "2026-12-03T17:08:42.193220",
+    "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-28T17:53:44.487988",
-      "rows_added": 750,
-      "total_rows": 27440,
-      "success": true
-    },
     {
       "timestamp": "2026-05-30T15:49:35.222727",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-02T12:49:01.517807",
       "rows_added": 362,
       "total_rows": 73912,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-03T17:08:42.193223",
+      "rows_added": 362,
+      "total_rows": 74274,
       "success": true
     }
   ]

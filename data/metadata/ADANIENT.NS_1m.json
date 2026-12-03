@@ -2,25 +2,19 @@
   "symbol": "ADANIENT.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:18:29.777604",
-  "last_update": "2026-12-02T12:45:03.979889",
-  "total_rows": 73911,
+  "last_update": "2026-12-03T17:04:46.764254",
+  "total_rows": 74273,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-01 15:28:00+05:30"
+    "end": "2026-12-02 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-02T12:45:03.979896",
-    "issues_count": 40,
+    "last_validated": "2026-12-03T17:04:46.764261",
+    "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-28T17:53:05.046403",
-      "rows_added": 750,
-      "total_rows": 27441,
-      "success": true
-    },
     {
       "timestamp": "2026-05-30T15:48:58.137386",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-02T12:45:03.979900",
       "rows_added": 361,
       "total_rows": 73911,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-03T17:04:46.764264",
+      "rows_added": 362,
+      "total_rows": 74273,
       "success": true
     }
   ]

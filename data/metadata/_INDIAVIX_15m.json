@@ -2,25 +2,19 @@
   "symbol": "^INDIAVIX",
   "interval": "15m",
   "created_at": "2026-02-14T16:01:00.811962",
-  "last_update": "2026-12-02T13:02:09.473587",
-  "total_rows": 6271,
+  "last_update": "2026-12-03T17:21:46.060606",
+  "total_rows": 6296,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-01 15:15:00+05:30"
+    "end": "2026-12-02 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-02T13:02:09.473595",
+    "last_validated": "2026-12-03T17:21:46.060614",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-03T18:49:38.314727",
-      "rows_added": 25,
-      "total_rows": 3171,
-      "success": true
-    },
     {
       "timestamp": "2026-06-05T17:12:39.603826",
       "rows_added": 50,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-02T13:02:09.473598",
       "rows_added": 25,
       "total_rows": 6271,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-03T17:21:46.060617",
+      "rows_added": 25,
+      "total_rows": 6296,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "PIIND.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:43:33.842205",
-  "last_update": "2026-12-02T12:59:57.552422",
-  "total_rows": 73335,
+  "last_update": "2026-12-03T17:19:32.465477",
+  "total_rows": 73697,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-01 15:28:00+05:30"
+    "end": "2026-12-02 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-02T12:59:57.552429",
-    "issues_count": 71,
+    "last_validated": "2026-12-03T17:19:32.465486",
+    "issues_count": 72,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-03T18:47:36.359465",
-      "rows_added": 375,
-      "total_rows": 28419,
-      "success": true
-    },
     {
       "timestamp": "2026-06-05T17:11:20.083060",
       "rows_added": 746,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-02T12:59:57.552431",
       "rows_added": 361,
       "total_rows": 73335,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-03T17:19:32.465489",
+      "rows_added": 362,
+      "total_rows": 73697,
       "success": true
     }
   ]

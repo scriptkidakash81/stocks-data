@@ -2,25 +2,19 @@
   "symbol": "MGL.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:43:00.099937",
-  "last_update": "2026-12-02T12:59:27.453224",
-  "total_rows": 71995,
+  "last_update": "2026-12-03T17:19:04.585195",
+  "total_rows": 72349,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-01 15:29:00+05:30"
+    "end": "2026-12-02 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-02T12:59:27.453232",
-    "issues_count": 437,
+    "last_validated": "2026-12-03T17:19:04.585203",
+    "issues_count": 443,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-03T18:47:17.592431",
-      "rows_added": 362,
-      "total_rows": 27941,
-      "success": true
-    },
     {
       "timestamp": "2026-06-05T17:11:02.850977",
       "rows_added": 721,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-02T12:59:27.453236",
       "rows_added": 361,
       "total_rows": 71995,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-03T17:19:04.585207",
+      "rows_added": 354,
+      "total_rows": 72349,
       "success": true
     }
   ]

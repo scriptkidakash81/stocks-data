@@ -2,25 +2,19 @@
   "symbol": "BANKBARODA.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:32:25.973427",
-  "last_update": "2026-12-02T12:51:12.123104",
-  "total_rows": 73919,
+  "last_update": "2026-12-03T17:10:59.374765",
+  "total_rows": 74281,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-01 15:28:00+05:30"
+    "end": "2026-12-02 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-02T12:51:12.123112",
-    "issues_count": 40,
+    "last_validated": "2026-12-03T17:10:59.374772",
+    "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-28T17:55:55.107160",
-      "rows_added": 750,
-      "total_rows": 27441,
-      "success": true
-    },
     {
       "timestamp": "2026-05-30T15:51:03.576329",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-02T12:51:12.123116",
       "rows_added": 362,
       "total_rows": 73919,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-03T17:10:59.374776",
+      "rows_added": 362,
+      "total_rows": 74281,
       "success": true
     }
   ]

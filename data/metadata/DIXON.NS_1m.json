@@ -2,25 +2,19 @@
   "symbol": "DIXON.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:38:15.799919",
-  "last_update": "2026-12-02T12:58:15.246370",
-  "total_rows": 73904,
+  "last_update": "2026-12-03T17:17:57.596543",
+  "total_rows": 74266,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-01 15:28:00+05:30"
+    "end": "2026-12-02 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-02T12:58:15.246379",
-    "issues_count": 40,
+    "last_validated": "2026-12-03T17:17:57.596549",
+    "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-03T18:46:33.271719",
-      "rows_added": 375,
-      "total_rows": 28566,
-      "success": true
-    },
     {
       "timestamp": "2026-06-05T17:10:21.423623",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-02T12:58:15.246382",
       "rows_added": 362,
       "total_rows": 73904,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-03T17:17:57.596552",
+      "rows_added": 362,
+      "total_rows": 74266,
       "success": true
     }
   ]

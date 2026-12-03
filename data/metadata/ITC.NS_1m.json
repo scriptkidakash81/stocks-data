@@ -2,25 +2,19 @@
   "symbol": "ITC.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:10:26.180170",
-  "last_update": "2026-12-02T12:41:26.732708",
-  "total_rows": 73928,
+  "last_update": "2026-12-03T17:00:58.431441",
+  "total_rows": 74290,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-01 15:28:00+05:30"
+    "end": "2026-12-02 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-02T12:41:26.732715",
-    "issues_count": 40,
+    "last_validated": "2026-12-03T17:00:58.431449",
+    "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-22T16:44:53.463281",
-      "rows_added": 750,
-      "total_rows": 25941,
-      "success": true
-    },
     {
       "timestamp": "2026-05-24T15:44:20.702012",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-02T12:41:26.732717",
       "rows_added": 362,
       "total_rows": 73928,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-03T17:00:58.431451",
+      "rows_added": 362,
+      "total_rows": 74290,
       "success": true
     }
   ]
