@@ -2,25 +2,19 @@
   "symbol": "SIEMENS.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:19:16.434831",
-  "last_update": "2026-12-03T17:09:01.108114",
-  "total_rows": 18748,
+  "last_update": "2026-12-04T22:20:37.280124",
+  "total_rows": 18821,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-02 15:25:00+05:30"
+    "end": "2026-12-03 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-03T17:09:01.108123",
-    "issues_count": 15,
+    "last_validated": "2026-12-04T22:20:37.280133",
+    "issues_count": 16,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-30T15:49:47.325066",
-      "rows_added": 75,
-      "total_rows": 9389,
-      "success": true
-    },
     {
       "timestamp": "2026-06-02T18:20:39.387233",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-03T17:09:01.108127",
       "rows_added": 74,
       "total_rows": 18748,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T22:20:37.280136",
+      "rows_added": 73,
+      "total_rows": 18821,
       "success": true
     }
   ]

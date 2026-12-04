@@ -2,25 +2,19 @@
   "symbol": "GODREJPROP.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:23:42.848583",
-  "last_update": "2026-12-03T17:09:47.361301",
-  "total_rows": 18759,
+  "last_update": "2026-12-04T22:21:23.557944",
+  "total_rows": 18832,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-02 15:25:00+05:30"
+    "end": "2026-12-03 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-03T17:09:47.361310",
-    "issues_count": 10,
+    "last_validated": "2026-12-04T22:21:23.557969",
+    "issues_count": 11,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-30T15:50:16.685806",
-      "rows_added": 75,
-      "total_rows": 9389,
-      "success": true
-    },
     {
       "timestamp": "2026-06-02T18:21:08.887273",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-03T17:09:47.361314",
       "rows_added": 74,
       "total_rows": 18759,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T22:21:23.557973",
+      "rows_added": 73,
+      "total_rows": 18832,
       "success": true
     }
   ]

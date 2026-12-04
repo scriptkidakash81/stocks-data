@@ -2,25 +2,19 @@
   "symbol": "CROMPTON.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:33:08.329916",
-  "last_update": "2026-12-03T17:12:19.372519",
-  "total_rows": 74253,
+  "last_update": "2026-12-04T22:23:55.578084",
+  "total_rows": 74615,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-02 15:28:00+05:30"
+    "end": "2026-12-03 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-03T17:12:19.372527",
-    "issues_count": 40,
+    "last_validated": "2026-12-04T22:23:55.578092",
+    "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-05T17:05:28.241850",
-      "rows_added": 749,
-      "total_rows": 29309,
-      "success": true
-    },
     {
       "timestamp": "2026-06-07T16:00:35.953917",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-03T17:12:19.372530",
       "rows_added": 362,
       "total_rows": 74253,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T22:23:55.578095",
+      "rows_added": 362,
+      "total_rows": 74615,
       "success": true
     }
   ]

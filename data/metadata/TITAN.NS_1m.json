@@ -2,25 +2,19 @@
   "symbol": "TITAN.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:10:56.545449",
-  "last_update": "2026-12-03T17:01:55.363346",
-  "total_rows": 74272,
+  "last_update": "2026-12-04T22:13:32.328873",
+  "total_rows": 74633,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-02 15:28:00+05:30"
+    "end": "2026-12-03 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-03T17:01:55.363354",
-    "issues_count": 41,
+    "last_validated": "2026-12-04T22:13:32.328881",
+    "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-26T17:46:23.227766",
-      "rows_added": 375,
-      "total_rows": 26691,
-      "success": true
-    },
     {
       "timestamp": "2026-05-28T17:51:05.454095",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-03T17:01:55.363357",
       "rows_added": 361,
       "total_rows": 74272,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T22:13:32.328884",
+      "rows_added": 361,
+      "total_rows": 74633,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "TATASTEEL.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:15:21.311416",
-  "last_update": "2026-12-03T17:02:35.536709",
-  "total_rows": 74289,
+  "last_update": "2026-12-04T22:14:12.290104",
+  "total_rows": 74651,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-02 15:28:00+05:30"
+    "end": "2026-12-03 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-03T17:02:35.536717",
-    "issues_count": 41,
+    "last_validated": "2026-12-04T22:14:12.290111",
+    "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-26T17:46:49.092276",
-      "rows_added": 375,
-      "total_rows": 26691,
-      "success": true
-    },
     {
       "timestamp": "2026-05-28T17:51:33.253672",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-03T17:02:35.536720",
       "rows_added": 362,
       "total_rows": 74289,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T22:14:12.290113",
+      "rows_added": 362,
+      "total_rows": 74651,
       "success": true
     }
   ]

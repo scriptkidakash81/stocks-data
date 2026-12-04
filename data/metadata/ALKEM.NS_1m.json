@@ -2,25 +2,19 @@
   "symbol": "ALKEM.NS",
   "interval": "1m",
   "created_at": "2026-02-14T16:00:26.193731",
-  "last_update": "2026-12-03T17:20:39.947556",
-  "total_rows": 73708,
+  "last_update": "2026-12-04T22:32:20.094506",
+  "total_rows": 74064,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-02 15:28:00+05:30"
+    "end": "2026-12-03 15:14:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-03T17:20:39.947564",
-    "issues_count": 100,
+    "last_validated": "2026-12-04T22:32:20.094513",
+    "issues_count": 101,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-05T17:12:00.531497",
-      "rows_added": 750,
-      "total_rows": 29162,
-      "success": true
-    },
     {
       "timestamp": "2026-06-07T16:08:08.077733",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-03T17:20:39.947568",
       "rows_added": 361,
       "total_rows": 73708,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T22:32:20.094518",
+      "rows_added": 356,
+      "total_rows": 74064,
       "success": true
     }
   ]

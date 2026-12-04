@@ -2,25 +2,19 @@
   "symbol": "CONCOR.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:38:27.872544",
-  "last_update": "2026-12-03T17:18:19.630194",
-  "total_rows": 74197,
+  "last_update": "2026-12-04T22:29:57.360166",
+  "total_rows": 74558,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-02 15:28:00+05:30"
+    "end": "2026-12-03 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-03T17:18:19.630200",
+    "last_validated": "2026-12-04T22:29:57.360173",
     "issues_count": 40,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-05T17:10:35.195826",
-      "rows_added": 750,
-      "total_rows": 29306,
-      "success": true
-    },
     {
       "timestamp": "2026-06-07T16:05:53.334979",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-03T17:18:19.630203",
       "rows_added": 362,
       "total_rows": 74197,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T22:29:57.360176",
+      "rows_added": 361,
+      "total_rows": 74558,
       "success": true
     }
   ]

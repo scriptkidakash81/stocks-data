@@ -2,25 +2,19 @@
   "symbol": "AUBANK.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:38:00.770010",
-  "last_update": "2026-12-03T17:17:29.418685",
-  "total_rows": 74269,
+  "last_update": "2026-12-04T22:29:06.416809",
+  "total_rows": 74630,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-02 15:28:00+05:30"
+    "end": "2026-12-03 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-03T17:17:29.418693",
+    "last_validated": "2026-12-04T22:29:06.416815",
     "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-05T17:10:04.019530",
-      "rows_added": 750,
-      "total_rows": 29316,
-      "success": true
-    },
     {
       "timestamp": "2026-06-07T16:05:18.222230",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-03T17:17:29.418697",
       "rows_added": 362,
       "total_rows": 74269,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-04T22:29:06.416817",
+      "rows_added": 361,
+      "total_rows": 74630,
       "success": true
     }
   ]
