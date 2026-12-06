@@ -2,25 +2,19 @@
   "symbol": "TMCV.NS",
   "interval": "5m",
   "created_at": "2026-02-14T18:23:46.668525",
-  "last_update": "2026-12-04T22:14:08.384511",
-  "total_rows": 18986,
+  "last_update": "2026-12-06T22:08:50.415875",
+  "total_rows": 19061,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-03 15:25:00+05:30"
+    "end": "2026-12-04 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-04T22:14:08.384518",
+    "last_validated": "2026-12-06T22:08:50.415883",
     "issues_count": 4,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-05-28T17:51:30.431395",
-      "rows_added": 150,
-      "total_rows": 9314,
-      "success": true
-    },
     {
       "timestamp": "2026-05-30T15:47:31.570467",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-04T22:14:08.384520",
       "rows_added": 75,
       "total_rows": 18986,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-06T22:08:50.415887",
+      "rows_added": 75,
+      "total_rows": 19061,
       "success": true
     }
   ]

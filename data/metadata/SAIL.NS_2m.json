@@ -2,25 +2,19 @@
   "symbol": "SAIL.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:33:11.903121",
-  "last_update": "2026-12-04T22:24:02.623116",
-  "total_rows": 41383,
+  "last_update": "2026-12-06T22:18:44.884940",
+  "total_rows": 41565,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-03 15:29:00+05:30"
+    "end": "2026-12-04 15:27:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-04T22:24:02.623124",
-    "issues_count": 41,
+    "last_validated": "2026-12-06T22:18:44.884947",
+    "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-07T16:00:40.763466",
-      "rows_added": 188,
-      "total_rows": 18827,
-      "success": true
-    },
     {
       "timestamp": "2026-06-09T17:15:57.075035",
       "rows_added": 188,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-04T22:24:02.623128",
       "rows_added": 182,
       "total_rows": 41383,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-06T22:18:44.884951",
+      "rows_added": 182,
+      "total_rows": 41565,
       "success": true
     }
   ]

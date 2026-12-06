@@ -2,25 +2,19 @@
   "symbol": "TVSMOTOR.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:37:40.703430",
-  "last_update": "2026-12-04T22:28:28.159594",
-  "total_rows": 18837,
+  "last_update": "2026-12-06T22:23:10.605238",
+  "total_rows": 18910,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-03 15:10:00+05:30"
+    "end": "2026-12-04 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-04T22:28:28.159602",
-    "issues_count": 11,
+    "last_validated": "2026-12-06T22:23:10.605244",
+    "issues_count": 12,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-07T16:04:51.893159",
-      "rows_added": 75,
-      "total_rows": 9764,
-      "success": true
-    },
     {
       "timestamp": "2026-06-09T17:20:47.390430",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-04T22:28:28.159606",
       "rows_added": 72,
       "total_rows": 18837,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-06T22:23:10.605246",
+      "rows_added": 73,
+      "total_rows": 18910,
       "success": true
     }
   ]

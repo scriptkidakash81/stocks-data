@@ -2,25 +2,19 @@
   "symbol": "COLPAL.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:32:07.897589",
-  "last_update": "2026-12-04T22:22:01.530917",
-  "total_rows": 74510,
+  "last_update": "2026-12-06T22:16:43.180262",
+  "total_rows": 74868,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-03 15:15:00+05:30"
+    "end": "2026-12-04 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-04T22:22:01.530925",
-    "issues_count": 43,
+    "last_validated": "2026-12-06T22:16:43.180270",
+    "issues_count": 45,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-02T00:00:05.392348",
-      "rows_added": 375,
-      "total_rows": 28121,
-      "success": true
-    },
     {
       "timestamp": "2026-06-03T18:40:20.531243",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-04T22:22:01.530929",
       "rows_added": 361,
       "total_rows": 74510,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-06T22:16:43.180273",
+      "rows_added": 358,
+      "total_rows": 74868,
       "success": true
     }
   ]

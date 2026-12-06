@@ -2,25 +2,19 @@
   "symbol": "UPL.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:18:17.550387",
-  "last_update": "2026-12-04T22:16:11.405303",
-  "total_rows": 74617,
+  "last_update": "2026-12-06T22:10:53.502264",
+  "total_rows": 74979,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-03 15:29:00+05:30"
+    "end": "2026-12-04 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-04T22:16:11.405309",
-    "issues_count": 42,
+    "last_validated": "2026-12-06T22:10:53.502271",
+    "issues_count": 43,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-02T18:19:41.186417",
-      "rows_added": 375,
-      "total_rows": 28187,
-      "success": true
-    },
     {
       "timestamp": "2026-06-03T18:38:29.110843",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-04T22:16:11.405312",
       "rows_added": 362,
       "total_rows": 74617,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-06T22:10:53.502275",
+      "rows_added": 362,
+      "total_rows": 74979,
       "success": true
     }
   ]

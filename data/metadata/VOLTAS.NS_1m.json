@@ -2,25 +2,19 @@
   "symbol": "VOLTAS.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:33:05.260636",
-  "last_update": "2026-12-04T22:23:49.820395",
-  "total_rows": 74528,
+  "last_update": "2026-12-06T22:18:31.961949",
+  "total_rows": 74890,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-03 15:14:00+05:30"
+    "end": "2026-12-04 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-04T22:23:49.820403",
-    "issues_count": 45,
+    "last_validated": "2026-12-06T22:18:31.961954",
+    "issues_count": 46,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-07T16:00:32.011376",
-      "rows_added": 375,
-      "total_rows": 29683,
-      "success": true
-    },
     {
       "timestamp": "2026-06-09T17:15:47.961810",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-04T22:23:49.820407",
       "rows_added": 360,
       "total_rows": 74528,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-06T22:18:31.961957",
+      "rows_added": 362,
+      "total_rows": 74890,
       "success": true
     }
   ]

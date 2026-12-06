@@ -2,25 +2,19 @@
   "symbol": "ABFRL.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:38:33.926724",
-  "last_update": "2026-12-04T22:30:08.836673",
-  "total_rows": 75217,
+  "last_update": "2026-12-06T22:24:51.495439",
+  "total_rows": 75591,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-03 15:29:00+05:30"
+    "end": "2026-12-04 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-04T22:30:08.836680",
+    "last_validated": "2026-12-06T22:24:51.495445",
     "issues_count": 21,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-07T16:06:01.696308",
-      "rows_added": 372,
-      "total_rows": 29526,
-      "success": true
-    },
     {
       "timestamp": "2026-06-09T17:21:59.788796",
       "rows_added": 371,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-04T22:30:08.836684",
       "rows_added": 369,
       "total_rows": 75217,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-06T22:24:51.495447",
+      "rows_added": 374,
+      "total_rows": 75591,
       "success": true
     }
   ]

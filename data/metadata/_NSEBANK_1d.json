@@ -2,25 +2,19 @@
   "symbol": "^NSEBANK",
   "interval": "1d",
   "created_at": "2026-02-14T16:00:55.870849",
-  "last_update": "2026-12-04T22:33:13.573014",
-  "total_rows": 4436,
+  "last_update": "2026-12-06T22:27:56.276756",
+  "total_rows": 4437,
   "date_range": {
     "start": "2007-09-17 00:00:00+05:30",
-    "end": "2026-12-03 00:00:00+05:30"
+    "end": "2026-12-04 00:00:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-04T22:33:13.573020",
+    "last_validated": "2026-12-06T22:27:56.276762",
     "issues_count": 26,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-03T18:49:31.857105",
-      "rows_added": 1,
-      "total_rows": 4311,
-      "success": true
-    },
     {
       "timestamp": "2026-06-05T17:12:33.691306",
       "rows_added": 2,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-04T22:33:13.573022",
       "rows_added": 1,
       "total_rows": 4436,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-06T22:27:56.276764",
+      "rows_added": 1,
+      "total_rows": 4437,
       "success": true
     }
   ]

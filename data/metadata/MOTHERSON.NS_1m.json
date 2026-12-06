@@ -2,25 +2,19 @@
   "symbol": "MOTHERSON.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:19:21.418228",
-  "last_update": "2026-12-04T22:20:46.838570",
-  "total_rows": 74646,
+  "last_update": "2026-12-06T22:15:28.577565",
+  "total_rows": 75008,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-03 15:15:00+05:30"
+    "end": "2026-12-04 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-04T22:20:46.838576",
-    "issues_count": 41,
+    "last_validated": "2026-12-06T22:15:28.577573",
+    "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-02T18:20:45.821284",
-      "rows_added": 375,
-      "total_rows": 28191,
-      "success": true
-    },
     {
       "timestamp": "2026-06-03T18:39:32.243505",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-04T22:20:46.838579",
       "rows_added": 361,
       "total_rows": 74646,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-06T22:15:28.577576",
+      "rows_added": 362,
+      "total_rows": 75008,
       "success": true
     }
   ]

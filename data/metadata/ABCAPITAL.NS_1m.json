@@ -2,25 +2,19 @@
   "symbol": "ABCAPITAL.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:38:30.920042",
-  "last_update": "2026-12-04T22:30:03.079593",
-  "total_rows": 74633,
+  "last_update": "2026-12-06T22:24:45.736145",
+  "total_rows": 74994,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-03 15:15:00+05:30"
+    "end": "2026-12-04 15:28:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-04T22:30:03.079600",
-    "issues_count": 40,
+    "last_validated": "2026-12-06T22:24:45.736151",
+    "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-07T16:05:57.253819",
-      "rows_added": 375,
-      "total_rows": 29691,
-      "success": true
-    },
     {
       "timestamp": "2026-06-09T17:21:55.711087",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-04T22:30:03.079603",
       "rows_added": 361,
       "total_rows": 74633,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-06T22:24:45.736153",
+      "rows_added": 361,
+      "total_rows": 74994,
       "success": true
     }
   ]
