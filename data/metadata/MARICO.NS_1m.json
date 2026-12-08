@@ -2,25 +2,19 @@
   "symbol": "MARICO.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:23:47.870282",
-  "last_update": "2026-12-06T22:16:14.531479",
-  "total_rows": 75006,
+  "last_update": "2026-12-08T04:14:08.162977",
+  "total_rows": 75381,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-04 15:28:00+05:30"
+    "end": "2026-12-07 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-06T22:16:14.531491",
+    "last_validated": "2026-12-08T04:14:08.162983",
     "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-03T18:40:01.997666",
-      "rows_added": 375,
-      "total_rows": 28566,
-      "success": true
-    },
     {
       "timestamp": "2026-06-05T17:04:01.878673",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-06T22:16:14.531494",
       "rows_added": 362,
       "total_rows": 75006,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-08T04:14:08.162986",
+      "rows_added": 375,
+      "total_rows": 75381,
       "success": true
     }
   ]

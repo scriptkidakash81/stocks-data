@@ -2,25 +2,19 @@
   "symbol": "IDFCFIRSTB.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:32:31.928003",
-  "last_update": "2026-12-06T22:17:28.533777",
-  "total_rows": 75010,
+  "last_update": "2026-12-08T04:16:32.313052",
+  "total_rows": 75385,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-04 15:28:00+05:30"
+    "end": "2026-12-07 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-06T22:17:28.533782",
+    "last_validated": "2026-12-08T04:16:32.313060",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-03T18:40:50.207400",
-      "rows_added": 375,
-      "total_rows": 28566,
-      "success": true
-    },
     {
       "timestamp": "2026-06-05T17:04:46.936884",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-06T22:17:28.533785",
       "rows_added": 362,
       "total_rows": 75010,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-08T04:16:32.313064",
+      "rows_added": 375,
+      "total_rows": 75385,
       "success": true
     }
   ]
