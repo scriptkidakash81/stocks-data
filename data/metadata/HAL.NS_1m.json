@@ -2,25 +2,19 @@
   "symbol": "HAL.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:43:20.940400",
-  "last_update": "2026-12-08T04:36:06.936221",
-  "total_rows": 75371,
+  "last_update": "2026-12-10T05:38:51.954387",
+  "total_rows": 76121,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-07 15:29:00+05:30"
+    "end": "2026-12-09 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-08T04:36:06.936227",
+    "last_validated": "2026-12-10T05:38:51.954394",
     "issues_count": 43,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-10T17:58:11.561700",
-      "rows_added": 375,
-      "total_rows": 30440,
-      "success": true
-    },
     {
       "timestamp": "2026-06-11T18:03:37.624879",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-08T04:36:06.936232",
       "rows_added": 375,
       "total_rows": 75371,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T05:38:51.954396",
+      "rows_added": 750,
+      "total_rows": 76121,
       "success": true
     }
   ]

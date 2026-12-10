@@ -2,25 +2,19 @@
   "symbol": "BATAINDIA.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:47:57.231636",
-  "last_update": "2026-12-08T04:37:52.063784",
-  "total_rows": 73074,
+  "last_update": "2026-12-10T05:39:18.865559",
+  "total_rows": 73743,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-07 15:29:00+05:30"
+    "end": "2026-12-09 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-08T04:37:52.063791",
-    "issues_count": 355,
+    "last_validated": "2026-12-10T05:39:18.865565",
+    "issues_count": 369,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-10T17:58:34.462119",
-      "rows_added": 339,
-      "total_rows": 29252,
-      "success": true
-    },
     {
       "timestamp": "2026-06-11T18:04:02.162940",
       "rows_added": 322,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-08T04:37:52.063795",
       "rows_added": 364,
       "total_rows": 73074,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T05:39:18.865568",
+      "rows_added": 669,
+      "total_rows": 73743,
       "success": true
     }
   ]

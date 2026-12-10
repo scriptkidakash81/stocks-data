@@ -2,25 +2,19 @@
   "symbol": "TORNTPOWER.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:32:57.627227",
-  "last_update": "2026-12-08T04:18:31.418407",
-  "total_rows": 6382,
+  "last_update": "2026-12-10T05:27:24.580206",
+  "total_rows": 6432,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-07 15:15:00+05:30"
+    "end": "2026-12-09 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-08T04:18:31.418412",
+    "last_validated": "2026-12-10T05:27:24.580211",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-10T17:51:59.183274",
-      "rows_added": 25,
-      "total_rows": 3307,
-      "success": true
-    },
     {
       "timestamp": "2026-06-11T17:57:16.677678",
       "rows_added": 25,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-08T04:18:31.418414",
       "rows_added": 25,
       "total_rows": 6382,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T05:27:24.580213",
+      "rows_added": 50,
+      "total_rows": 6432,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "SBILIFE.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:18:41.712484",
-  "last_update": "2026-12-08T04:05:38.157861",
-  "total_rows": 6364,
+  "last_update": "2026-12-10T05:18:51.171367",
+  "total_rows": 6414,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-07 15:15:00+05:30"
+    "end": "2026-12-09 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-08T04:05:38.157869",
+    "last_validated": "2026-12-10T05:18:51.171373",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-05T17:02:49.953703",
-      "rows_added": 50,
-      "total_rows": 3232,
-      "success": true
-    },
     {
       "timestamp": "2026-06-07T15:57:36.653430",
       "rows_added": 25,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-08T04:05:38.157873",
       "rows_added": 25,
       "total_rows": 6364,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T05:18:51.171375",
+      "rows_added": 50,
+      "total_rows": 6414,
       "success": true
     }
   ]

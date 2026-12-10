@@ -2,25 +2,19 @@
   "symbol": "SHREECEM.NS",
   "interval": "1d",
   "created_at": "2026-02-14T15:18:29.177967",
-  "last_update": "2026-12-08T04:05:22.693460",
-  "total_rows": 6324,
+  "last_update": "2026-12-10T05:18:38.620276",
+  "total_rows": 6326,
   "date_range": {
     "start": "2001-07-02 00:00:00+05:30",
-    "end": "2026-12-07 00:00:00+05:30"
+    "end": "2026-12-09 00:00:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-08T04:05:22.693466",
-    "issues_count": 12,
+    "last_validated": "2026-12-10T05:18:38.620282",
+    "issues_count": 16,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-05T17:02:40.169980",
-      "rows_added": 2,
-      "total_rows": 6198,
-      "success": true
-    },
     {
       "timestamp": "2026-06-07T15:57:26.245264",
       "rows_added": 1,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-08T04:05:22.693468",
       "rows_added": 1,
       "total_rows": 6324,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T05:18:38.620284",
+      "rows_added": 2,
+      "total_rows": 6326,
       "success": true
     }
   ]

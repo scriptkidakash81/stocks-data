@@ -2,25 +2,19 @@
   "symbol": "HAVELLS.NS",
   "interval": "1d",
   "created_at": "2026-02-14T15:19:20.944543",
-  "last_update": "2026-12-08T04:12:08.648670",
-  "total_rows": 6066,
+  "last_update": "2026-12-10T05:23:56.598835",
+  "total_rows": 6068,
   "date_range": {
     "start": "2002-07-01 00:00:00+05:30",
-    "end": "2026-12-07 00:00:00+05:30"
+    "end": "2026-12-09 00:00:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-08T04:12:08.648675",
-    "issues_count": 11,
+    "last_validated": "2026-12-10T05:23:56.598840",
+    "issues_count": 15,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-03T18:39:30.868886",
-      "rows_added": 1,
-      "total_rows": 5937,
-      "success": true
-    },
     {
       "timestamp": "2026-06-05T17:03:32.780358",
       "rows_added": 2,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-08T04:12:08.648678",
       "rows_added": 1,
       "total_rows": 6066,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T05:23:56.598842",
+      "rows_added": 2,
+      "total_rows": 6068,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "PNB.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:32:23.069839",
-  "last_update": "2026-12-08T04:16:15.301063",
-  "total_rows": 75387,
+  "last_update": "2026-12-10T05:25:57.400381",
+  "total_rows": 76137,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-07 15:29:00+05:30"
+    "end": "2026-12-09 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-08T04:16:15.301072",
+    "last_validated": "2026-12-10T05:25:57.400387",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-05T17:04:36.428029",
-      "rows_added": 750,
-      "total_rows": 29316,
-      "success": true
-    },
     {
       "timestamp": "2026-06-07T15:59:36.717909",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-08T04:16:15.301076",
       "rows_added": 375,
       "total_rows": 75387,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-10T05:25:57.400389",
+      "rows_added": 750,
+      "total_rows": 76137,
       "success": true
     }
   ]
