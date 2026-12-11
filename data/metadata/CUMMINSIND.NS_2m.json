@@ -2,25 +2,19 @@
   "symbol": "CUMMINSIND.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:37:52.233434",
-  "last_update": "2026-12-10T05:32:56.453277",
-  "total_rows": 42106,
+  "last_update": "2026-12-11T07:53:35.820056",
+  "total_rows": 42294,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-09 15:29:00+05:30"
+    "end": "2026-12-10 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:32:56.453282",
+    "last_validated": "2026-12-11T07:53:35.820061",
     "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-11T18:02:06.314042",
-      "rows_added": 188,
-      "total_rows": 19390,
-      "success": true
-    },
     {
       "timestamp": "2026-06-13T16:08:51.347699",
       "rows_added": 376,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:32:56.453284",
       "rows_added": 376,
       "total_rows": 42106,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:53:35.820063",
+      "rows_added": 188,
+      "total_rows": 42294,
       "success": true
     }
   ]

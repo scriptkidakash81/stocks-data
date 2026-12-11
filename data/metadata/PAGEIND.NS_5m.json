@@ -2,25 +2,19 @@
   "symbol": "PAGEIND.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:32:14.902097",
-  "last_update": "2026-12-10T05:25:08.987277",
-  "total_rows": 19106,
+  "last_update": "2026-12-11T07:42:49.358279",
+  "total_rows": 19181,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-09 15:25:00+05:30"
+    "end": "2026-12-10 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:25:08.987283",
+    "last_validated": "2026-12-11T07:42:49.358287",
     "issues_count": 25,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-07T15:59:25.836777",
-      "rows_added": 75,
-      "total_rows": 9765,
-      "success": true
-    },
     {
       "timestamp": "2026-06-09T17:14:40.309321",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:25:08.987285",
       "rows_added": 150,
       "total_rows": 19106,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:42:49.358291",
+      "rows_added": 75,
+      "total_rows": 19181,
       "success": true
     }
   ]

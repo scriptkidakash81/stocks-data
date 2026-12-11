@@ -2,25 +2,19 @@
   "symbol": "MPHASIS.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:37:34.698381",
-  "last_update": "2026-12-10T05:32:30.088439",
-  "total_rows": 19125,
+  "last_update": "2026-12-11T07:51:14.842628",
+  "total_rows": 19200,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-09 15:25:00+05:30"
+    "end": "2026-12-10 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:32:30.088445",
+    "last_validated": "2026-12-11T07:51:14.842636",
     "issues_count": 14,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-11T18:01:42.086890",
-      "rows_added": 75,
-      "total_rows": 9990,
-      "success": true
-    },
     {
       "timestamp": "2026-06-13T16:08:27.966386",
       "rows_added": 150,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:32:30.088447",
       "rows_added": 150,
       "total_rows": 19125,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:51:14.842640",
+      "rows_added": 75,
+      "total_rows": 19200,
       "success": true
     }
   ]

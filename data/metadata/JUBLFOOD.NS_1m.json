@@ -2,25 +2,19 @@
   "symbol": "JUBLFOOD.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:38:43.016536",
-  "last_update": "2026-12-10T05:37:48.345789",
-  "total_rows": 76073,
+  "last_update": "2026-12-11T07:56:21.875178",
+  "total_rows": 76448,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-09 15:29:00+05:30"
+    "end": "2026-12-10 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:37:48.345794",
+    "last_validated": "2026-12-11T07:56:21.875183",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-11T18:03:13.453936",
-      "rows_added": 375,
-      "total_rows": 30813,
-      "success": true
-    },
     {
       "timestamp": "2026-06-13T16:09:57.178089",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:37:48.345796",
       "rows_added": 750,
       "total_rows": 76073,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:56:21.875186",
+      "rows_added": 375,
+      "total_rows": 76448,
       "success": true
     }
   ]

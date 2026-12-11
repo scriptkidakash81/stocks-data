@@ -2,25 +2,19 @@
   "symbol": "CHOLAFIN.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:38:03.736926",
-  "last_update": "2026-12-10T05:35:01.991937",
-  "total_rows": 76115,
+  "last_update": "2026-12-11T07:53:57.121918",
+  "total_rows": 76490,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-09 15:29:00+05:30"
+    "end": "2026-12-10 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:35:01.991942",
+    "last_validated": "2026-12-11T07:53:57.121924",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-11T18:02:21.604901",
-      "rows_added": 375,
-      "total_rows": 30816,
-      "success": true
-    },
     {
       "timestamp": "2026-06-13T16:09:06.339378",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:35:01.991944",
       "rows_added": 750,
       "total_rows": 76115,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:53:57.121927",
+      "rows_added": 375,
+      "total_rows": 76490,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "AXISBANK.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:10:45.440912",
-  "last_update": "2026-12-10T05:14:56.287736",
-  "total_rows": 19138,
+  "last_update": "2026-12-11T07:23:02.876256",
+  "total_rows": 19213,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-09 15:25:00+05:30"
+    "end": "2026-12-10 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:14:56.287742",
+    "last_validated": "2026-12-11T07:23:02.876262",
     "issues_count": 12,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-03T18:36:30.877196",
-      "rows_added": 75,
-      "total_rows": 9540,
-      "success": true
-    },
     {
       "timestamp": "2026-06-05T17:00:45.458042",
       "rows_added": 150,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:14:56.287745",
       "rows_added": 150,
       "total_rows": 19138,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:23:02.876264",
+      "rows_added": 75,
+      "total_rows": 19213,
       "success": true
     }
   ]

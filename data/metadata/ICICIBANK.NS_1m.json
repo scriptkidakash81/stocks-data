@@ -2,25 +2,19 @@
   "symbol": "ICICIBANK.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:10:20.088204",
-  "last_update": "2026-12-10T05:14:18.439749",
-  "total_rows": 76119,
+  "last_update": "2026-12-11T07:21:03.626722",
+  "total_rows": 76494,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-09 15:29:00+05:30"
+    "end": "2026-12-10 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:14:18.439755",
+    "last_validated": "2026-12-11T07:21:03.626731",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-02T18:17:12.999889",
-      "rows_added": 375,
-      "total_rows": 28190,
-      "success": true
-    },
     {
       "timestamp": "2026-06-03T18:36:00.008233",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:14:18.439757",
       "rows_added": 750,
       "total_rows": 76119,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:21:03.626734",
+      "rows_added": 375,
+      "total_rows": 76494,
       "success": true
     }
   ]

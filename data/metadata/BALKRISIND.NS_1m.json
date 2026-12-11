@@ -2,25 +2,19 @@
   "symbol": "BALKRISIND.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:37:48.687636",
-  "last_update": "2026-12-10T05:32:51.126703",
-  "total_rows": 76026,
+  "last_update": "2026-12-11T07:53:29.102075",
+  "total_rows": 76401,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-09 15:29:00+05:30"
+    "end": "2026-12-10 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:32:51.126710",
+    "last_validated": "2026-12-11T07:53:29.102083",
     "issues_count": 141,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-11T18:02:01.380358",
-      "rows_added": 370,
-      "total_rows": 30212,
-      "success": true
-    },
     {
       "timestamp": "2026-06-13T16:08:46.719559",
       "rows_added": 749,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:32:51.126712",
       "rows_added": 693,
       "total_rows": 76026,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:53:29.102086",
+      "rows_added": 375,
+      "total_rows": 76401,
       "success": true
     }
   ]

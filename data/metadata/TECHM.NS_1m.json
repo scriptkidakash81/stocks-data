@@ -2,25 +2,19 @@
   "symbol": "TECHM.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:16:03.140897",
-  "last_update": "2026-12-10T05:16:47.851007",
-  "total_rows": 76127,
+  "last_update": "2026-12-11T07:26:25.008643",
+  "total_rows": 76502,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-09 15:29:00+05:30"
+    "end": "2026-12-10 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:16:47.851012",
+    "last_validated": "2026-12-11T07:26:25.008648",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-05T17:01:43.102591",
-      "rows_added": 750,
-      "total_rows": 29316,
-      "success": true
-    },
     {
       "timestamp": "2026-06-07T15:56:21.597146",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:16:47.851013",
       "rows_added": 750,
       "total_rows": 76127,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:26:25.008651",
+      "rows_added": 375,
+      "total_rows": 76502,
       "success": true
     }
   ]

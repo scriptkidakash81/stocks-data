@@ -2,25 +2,19 @@
   "symbol": "CANBK.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:32:28.944080",
-  "last_update": "2026-12-10T05:26:06.419963",
-  "total_rows": 76128,
+  "last_update": "2026-12-11T07:43:51.804402",
+  "total_rows": 76503,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-09 15:29:00+05:30"
+    "end": "2026-12-10 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:26:06.419968",
+    "last_validated": "2026-12-11T07:43:51.804407",
     "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-07T15:59:44.808434",
-      "rows_added": 375,
-      "total_rows": 29691,
-      "success": true
-    },
     {
       "timestamp": "2026-06-09T17:14:59.303243",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:26:06.419970",
       "rows_added": 750,
       "total_rows": 76128,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:43:51.804410",
+      "rows_added": 375,
+      "total_rows": 76503,
       "success": true
     }
   ]

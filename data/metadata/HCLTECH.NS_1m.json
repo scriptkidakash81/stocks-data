@@ -2,25 +2,19 @@
   "symbol": "HCLTECH.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:10:41.339152",
-  "last_update": "2026-12-10T05:14:50.429755",
-  "total_rows": 76131,
+  "last_update": "2026-12-11T07:22:55.339557",
+  "total_rows": 76506,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-09 15:29:00+05:30"
+    "end": "2026-12-10 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-10T05:14:50.429762",
+    "last_validated": "2026-12-11T07:22:55.339565",
     "issues_count": 43,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-02T18:17:39.107662",
-      "rows_added": 375,
-      "total_rows": 28191,
-      "success": true
-    },
     {
       "timestamp": "2026-06-03T18:36:26.073493",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-10T05:14:50.429764",
       "rows_added": 750,
       "total_rows": 76131,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-11T07:22:55.339568",
+      "rows_added": 375,
+      "total_rows": 76506,
       "success": true
     }
   ]
