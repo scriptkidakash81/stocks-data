@@ -2,25 +2,19 @@
   "symbol": "ABB.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:33:03.627416",
-  "last_update": "2026-12-11T07:45:31.752206",
-  "total_rows": 6439,
+  "last_update": "2026-12-13T06:04:53.464984",
+  "total_rows": 6464,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-10 15:15:00+05:30"
+    "end": "2026-12-11 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-11T07:45:31.752213",
+    "last_validated": "2026-12-13T06:04:53.465004",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-13T16:04:13.243492",
-      "rows_added": 50,
-      "total_rows": 3382,
-      "success": true
-    },
     {
       "timestamp": "2026-06-16T00:00:44.989713",
       "rows_added": 25,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-11T07:45:31.752216",
       "rows_added": 25,
       "total_rows": 6439,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-13T06:04:53.465007",
+      "rows_added": 25,
+      "total_rows": 6464,
       "success": true
     }
   ]

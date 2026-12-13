@@ -2,25 +2,19 @@
   "symbol": "WIPRO.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:11:05.603934",
-  "last_update": "2026-12-11T07:24:52.094632",
-  "total_rows": 76519,
+  "last_update": "2026-12-13T05:55:58.557597",
+  "total_rows": 76894,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-10 15:29:00+05:30"
+    "end": "2026-12-11 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-11T07:24:52.094638",
+    "last_validated": "2026-12-13T05:55:58.557603",
     "issues_count": 43,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-05T17:01:08.531278",
-      "rows_added": 750,
-      "total_rows": 29316,
-      "success": true
-    },
     {
       "timestamp": "2026-06-07T15:55:42.256476",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-11T07:24:52.094640",
       "rows_added": 375,
       "total_rows": 76519,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-13T05:55:58.557605",
+      "rows_added": 375,
+      "total_rows": 76894,
       "success": true
     }
   ]

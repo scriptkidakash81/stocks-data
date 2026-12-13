@@ -2,25 +2,19 @@
   "symbol": "BAJFINANCE.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:10:47.442688",
-  "last_update": "2026-12-11T07:23:06.652268",
-  "total_rows": 76508,
+  "last_update": "2026-12-13T05:55:30.129830",
+  "total_rows": 76883,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-10 15:29:00+05:30"
+    "end": "2026-12-11 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-11T07:23:06.652274",
+    "last_validated": "2026-12-13T05:55:30.129837",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-05T17:00:47.984958",
-      "rows_added": 750,
-      "total_rows": 29316,
-      "success": true
-    },
     {
       "timestamp": "2026-06-07T15:55:18.877942",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-11T07:23:06.652276",
       "rows_added": 375,
       "total_rows": 76508,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-13T05:55:30.129841",
+      "rows_added": 375,
+      "total_rows": 76883,
       "success": true
     }
   ]
