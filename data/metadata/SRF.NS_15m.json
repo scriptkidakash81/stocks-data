@@ -2,25 +2,19 @@
   "symbol": "SRF.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:32:54.604600",
-  "last_update": "2026-12-13T06:04:38.551362",
-  "total_rows": 6461,
+  "last_update": "2026-12-15T11:53:40.419411",
+  "total_rows": 6486,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-11 15:15:00+05:30"
+    "end": "2026-12-14 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-13T06:04:38.551367",
+    "last_validated": "2026-12-15T11:53:40.419418",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T00:00:33.191631",
-      "rows_added": 25,
-      "total_rows": 3406,
-      "success": true
-    },
     {
       "timestamp": "2026-06-17T17:30:16.301813",
       "rows_added": 25,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-13T06:04:38.551369",
       "rows_added": 25,
       "total_rows": 6461,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-15T11:53:40.419421",
+      "rows_added": 25,
+      "total_rows": 6486,
       "success": true
     }
   ]

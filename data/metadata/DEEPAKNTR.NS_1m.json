@@ -2,25 +2,19 @@
   "symbol": "DEEPAKNTR.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:43:45.756097",
-  "last_update": "2026-12-13T06:11:57.741964",
-  "total_rows": 76551,
+  "last_update": "2026-12-15T12:01:40.136113",
+  "total_rows": 76903,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-11 15:29:00+05:30"
+    "end": "2026-12-14 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-13T06:11:57.741970",
-    "issues_count": 114,
+    "last_validated": "2026-12-15T12:01:40.136121",
+    "issues_count": 116,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T00:07:09.412524",
-      "rows_added": 358,
-      "total_rows": 31247,
-      "success": true
-    },
     {
       "timestamp": "2026-06-17T17:36:56.640007",
       "rows_added": 357,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-13T06:11:57.741973",
       "rows_added": 362,
       "total_rows": 76551,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-15T12:01:40.136125",
+      "rows_added": 352,
+      "total_rows": 76903,
       "success": true
     }
   ]
