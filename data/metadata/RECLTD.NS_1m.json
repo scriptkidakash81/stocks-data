@@ -2,25 +2,19 @@
   "symbol": "RECLTD.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:32:47.270493",
-  "last_update": "2026-12-15T11:53:26.497053",
-  "total_rows": 77255,
+  "last_update": "2026-12-16T22:42:36.849214",
+  "total_rows": 77630,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-14 15:29:00+05:30"
+    "end": "2026-12-15 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-15T11:53:26.497060",
+    "last_validated": "2026-12-16T22:42:36.849244",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T00:00:23.835427",
-      "rows_added": 375,
-      "total_rows": 31941,
-      "success": true
-    },
     {
       "timestamp": "2026-06-17T17:30:06.719325",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-15T11:53:26.497064",
       "rows_added": 375,
       "total_rows": 77255,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-16T22:42:36.849248",
+      "rows_added": 375,
+      "total_rows": 77630,
       "success": true
     }
   ]

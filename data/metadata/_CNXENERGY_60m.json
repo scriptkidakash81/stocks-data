@@ -2,25 +2,19 @@
   "symbol": "^CNXENERGY",
   "interval": "60m",
   "created_at": "2026-02-14T16:09:11.130896",
-  "last_update": "2026-12-15T12:05:12.893003",
-  "total_rows": 6496,
+  "last_update": "2026-12-16T22:54:17.377260",
+  "total_rows": 6503,
   "date_range": {
     "start": "2023-03-01 09:15:00+05:30",
-    "end": "2026-12-14 15:15:00+05:30"
+    "end": "2026-12-15 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-15T12:05:12.893011",
+    "last_validated": "2026-12-16T22:54:17.377267",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T00:09:45.391805",
-      "rows_added": 7,
-      "total_rows": 5628,
-      "success": true
-    },
     {
       "timestamp": "2026-06-17T17:42:36.513842",
       "rows_added": 7,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-15T12:05:12.893014",
       "rows_added": 7,
       "total_rows": 6496,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-16T22:54:17.377270",
+      "rows_added": 7,
+      "total_rows": 6503,
       "success": true
     }
   ]

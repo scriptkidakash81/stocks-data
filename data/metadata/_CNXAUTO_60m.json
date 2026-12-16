@@ -2,25 +2,19 @@
   "symbol": "^CNXAUTO",
   "interval": "60m",
   "created_at": "2026-02-14T16:08:59.041380",
-  "last_update": "2026-12-15T12:04:49.542279",
-  "total_rows": 6498,
+  "last_update": "2026-12-16T22:53:54.284800",
+  "total_rows": 6505,
   "date_range": {
     "start": "2023-03-01 09:15:00+05:30",
-    "end": "2026-12-14 15:15:00+05:30"
+    "end": "2026-12-15 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-15T12:04:49.542285",
+    "last_validated": "2026-12-16T22:53:54.284805",
     "issues_count": 1,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T00:09:29.709704",
-      "rows_added": 7,
-      "total_rows": 5630,
-      "success": true
-    },
     {
       "timestamp": "2026-06-17T17:39:55.918320",
       "rows_added": 7,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-15T12:04:49.542287",
       "rows_added": 7,
       "total_rows": 6498,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-16T22:53:54.284807",
+      "rows_added": 7,
+      "total_rows": 6505,
       "success": true
     }
   ]
