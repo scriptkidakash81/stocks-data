@@ -2,25 +2,19 @@
   "symbol": "^CNXFMCG",
   "interval": "5m",
   "created_at": "2026-02-14T16:09:01.073280",
-  "last_update": "2026-12-16T22:53:59.275806",
-  "total_rows": 19553,
+  "last_update": "2026-12-18T19:34:19.553201",
+  "total_rows": 19703,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-15 15:25:00+05:30"
+    "end": "2026-12-17 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-16T22:53:59.275812",
+    "last_validated": "2026-12-18T19:34:19.553205",
     "issues_count": 3,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-17T17:40:35.143033",
-      "rows_added": 75,
-      "total_rows": 10257,
-      "success": true
-    },
     {
       "timestamp": "2026-06-18T18:00:14.294689",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-16T22:53:59.275814",
       "rows_added": 75,
       "total_rows": 19553,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-18T19:34:19.553207",
+      "rows_added": 150,
+      "total_rows": 19703,
       "success": true
     }
   ]

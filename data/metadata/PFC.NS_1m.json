@@ -2,25 +2,19 @@
   "symbol": "PFC.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:32:44.197603",
-  "last_update": "2026-12-16T22:42:31.110502",
-  "total_rows": 77632,
+  "last_update": "2026-12-18T19:24:33.021115",
+  "total_rows": 78382,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-15 15:29:00+05:30"
+    "end": "2026-12-17 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-16T22:42:31.110509",
+    "last_validated": "2026-12-18T19:24:33.021120",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-17T17:30:02.649053",
-      "rows_added": 375,
-      "total_rows": 32316,
-      "success": true
-    },
     {
       "timestamp": "2026-06-18T17:49:37.586675",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-16T22:42:31.110513",
       "rows_added": 375,
       "total_rows": 77632,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-18T19:24:33.021122",
+      "rows_added": 750,
+      "total_rows": 78382,
       "success": true
     }
   ]

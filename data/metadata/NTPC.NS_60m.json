@@ -2,25 +2,19 @@
   "symbol": "NTPC.NS",
   "interval": "60m",
   "created_at": "2026-02-14T15:15:35.743235",
-  "last_update": "2026-12-16T22:33:46.105336",
-  "total_rows": 6484,
+  "last_update": "2026-12-18T19:16:39.220607",
+  "total_rows": 6498,
   "date_range": {
     "start": "2023-03-01 09:15:00+05:30",
-    "end": "2026-12-15 15:15:00+05:30"
+    "end": "2026-12-17 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-16T22:33:46.105343",
+    "last_validated": "2026-12-18T19:16:39.220612",
     "issues_count": 3,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-10T17:47:49.453632",
-      "rows_added": 7,
-      "total_rows": 5588,
-      "success": true
-    },
     {
       "timestamp": "2026-06-11T17:52:52.400276",
       "rows_added": 7,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-16T22:33:46.105346",
       "rows_added": 7,
       "total_rows": 6484,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-18T19:16:39.220614",
+      "rows_added": 14,
+      "total_rows": 6498,
       "success": true
     }
   ]

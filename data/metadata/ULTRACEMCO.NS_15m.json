@@ -2,25 +2,19 @@
   "symbol": "ULTRACEMCO.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:11:04.012790",
-  "last_update": "2026-12-16T22:33:04.641284",
-  "total_rows": 6505,
+  "last_update": "2026-12-18T19:16:04.127995",
+  "total_rows": 6555,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-15 15:15:00+05:30"
+    "end": "2026-12-17 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-16T22:33:04.641291",
+    "last_validated": "2026-12-18T19:16:04.128000",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-10T17:47:21.791571",
-      "rows_added": 25,
-      "total_rows": 3306,
-      "success": true
-    },
     {
       "timestamp": "2026-06-11T17:52:23.599584",
       "rows_added": 25,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-16T22:33:04.641293",
       "rows_added": 25,
       "total_rows": 6505,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-18T19:16:04.128002",
+      "rows_added": 50,
+      "total_rows": 6555,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "NIFTY_FIN_SERVICE.NS",
   "interval": "5m",
   "created_at": "2026-02-14T16:00:57.488299",
-  "last_update": "2026-12-16T22:52:42.657908",
-  "total_rows": 19553,
+  "last_update": "2026-12-18T19:33:45.265240",
+  "total_rows": 19703,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-15 15:25:00+05:30"
+    "end": "2026-12-17 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-16T22:52:42.657914",
+    "last_validated": "2026-12-18T19:33:45.265245",
     "issues_count": 3,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-18T17:57:56.421002",
-      "rows_added": 75,
-      "total_rows": 10332,
-      "success": true
-    },
     {
       "timestamp": "2026-06-20T16:13:00.425886",
       "rows_added": 150,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-16T22:52:42.657916",
       "rows_added": 75,
       "total_rows": 19553,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-18T19:33:45.265248",
+      "rows_added": 150,
+      "total_rows": 19703,
       "success": true
     }
   ]
