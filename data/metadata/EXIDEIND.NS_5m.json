@@ -2,25 +2,19 @@
   "symbol": "EXIDEIND.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:37:55.724702",
-  "last_update": "2026-12-18T19:30:03.254349",
-  "total_rows": 19735,
+  "last_update": "2026-12-20T19:02:56.182281",
+  "total_rows": 19810,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-17 15:25:00+05:30"
+    "end": "2026-12-18 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:30:03.254354",
+    "last_validated": "2026-12-20T19:02:56.182286",
     "issues_count": 4,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:10:00.361666",
-      "rows_added": 150,
-      "total_rows": 10514,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T00:05:15.156281",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:30:03.254356",
       "rows_added": 150,
       "total_rows": 19735,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T19:02:56.182288",
+      "rows_added": 75,
+      "total_rows": 19810,
       "success": true
     }
   ]

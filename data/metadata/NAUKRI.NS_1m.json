@@ -2,25 +2,19 @@
   "symbol": "NAUKRI.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:32:19.998198",
-  "last_update": "2026-12-18T19:23:52.567542",
-  "total_rows": 78376,
+  "last_update": "2026-12-20T18:56:48.889344",
+  "total_rows": 78751,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-17 15:29:00+05:30"
+    "end": "2026-12-18 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:23:52.567547",
+    "last_validated": "2026-12-20T18:56:48.889348",
     "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T18:51:17.434749",
-      "rows_added": 375,
-      "total_rows": 31939,
-      "success": true
-    },
     {
       "timestamp": "2026-06-18T17:49:04.314460",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:23:52.567549",
       "rows_added": 750,
       "total_rows": 78376,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T18:56:48.889350",
+      "rows_added": 375,
+      "total_rows": 78751,
       "success": true
     }
   ]

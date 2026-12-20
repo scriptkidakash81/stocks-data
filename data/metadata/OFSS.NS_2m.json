@@ -2,25 +2,19 @@
   "symbol": "OFSS.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:37:37.194002",
-  "last_update": "2026-12-18T19:29:33.249139",
-  "total_rows": 43236,
+  "last_update": "2026-12-20T19:02:26.458452",
+  "total_rows": 43424,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-17 15:29:00+05:30"
+    "end": "2026-12-18 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:29:33.249145",
+    "last_validated": "2026-12-20T19:02:26.458459",
     "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:09:36.044549",
-      "rows_added": 376,
-      "total_rows": 20706,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T00:04:50.940069",
       "rows_added": 188,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:29:33.249148",
       "rows_added": 376,
       "total_rows": 43236,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T19:02:26.458463",
+      "rows_added": 188,
+      "total_rows": 43424,
       "success": true
     }
   ]

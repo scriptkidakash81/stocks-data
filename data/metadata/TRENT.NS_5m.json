@@ -2,25 +2,19 @@
   "symbol": "TRENT.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:38:37.941487",
-  "last_update": "2026-12-18T19:31:11.010845",
-  "total_rows": 19577,
+  "last_update": "2026-12-20T19:04:04.290811",
+  "total_rows": 19652,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-17 15:25:00+05:30"
+    "end": "2026-12-18 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:31:11.010850",
+    "last_validated": "2026-12-20T19:04:04.290825",
     "issues_count": 14,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:10:55.587771",
-      "rows_added": 150,
-      "total_rows": 10514,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T00:06:10.405747",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:31:11.010852",
       "rows_added": 150,
       "total_rows": 19577,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T19:04:04.290828",
+      "rows_added": 75,
+      "total_rows": 19652,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "ADANIENSOL.NS",
   "interval": "1m",
   "created_at": "2026-02-14T18:10:04.105071",
-  "last_update": "2026-12-18T19:22:48.585206",
-  "total_rows": 78364,
+  "last_update": "2026-12-20T18:55:45.707731",
+  "total_rows": 78739,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-17 15:29:00+05:30"
+    "end": "2026-12-18 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:22:48.585213",
+    "last_validated": "2026-12-20T18:55:45.707737",
     "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T18:50:26.448860",
-      "rows_added": 375,
-      "total_rows": 31934,
-      "success": true
-    },
     {
       "timestamp": "2026-06-18T17:48:10.599594",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:22:48.585215",
       "rows_added": 750,
       "total_rows": 78364,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T18:55:45.707740",
+      "rows_added": 375,
+      "total_rows": 78739,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "PVRINOX.NS",
   "interval": "1m",
   "created_at": "2026-02-14T18:10:53.314692",
-  "last_update": "2026-12-18T19:31:23.989901",
-  "total_rows": 78070,
+  "last_update": "2026-12-20T19:04:17.618871",
+  "total_rows": 78445,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-17 15:29:00+05:30"
+    "end": "2026-12-18 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:31:23.989911",
+    "last_validated": "2026-12-20T19:04:17.618877",
     "issues_count": 136,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:11:06.184793",
-      "rows_added": 727,
-      "total_rows": 32565,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T00:06:21.142913",
       "rows_added": 362,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:31:23.989913",
       "rows_added": 750,
       "total_rows": 78070,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T19:04:17.618880",
+      "rows_added": 375,
+      "total_rows": 78445,
       "success": true
     }
   ]

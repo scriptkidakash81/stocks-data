@@ -2,25 +2,19 @@
   "symbol": "LTF.NS",
   "interval": "1m",
   "created_at": "2026-02-14T18:11:40.571633",
-  "last_update": "2026-12-18T19:32:41.438071",
-  "total_rows": 78384,
+  "last_update": "2026-12-20T19:05:35.558433",
+  "total_rows": 78759,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-17 15:29:00+05:30"
+    "end": "2026-12-18 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:32:41.438076",
+    "last_validated": "2026-12-20T19:05:35.558438",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:12:08.631612",
-      "rows_added": 750,
-      "total_rows": 33441,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T00:07:24.367443",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:32:41.438078",
       "rows_added": 750,
       "total_rows": 78384,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T19:05:35.558440",
+      "rows_added": 375,
+      "total_rows": 78759,
       "success": true
     }
   ]

@@ -2,25 +2,19 @@
   "symbol": "ASTRAL.NS",
   "interval": "5m",
   "created_at": "2026-02-14T16:00:36.434086",
-  "last_update": "2026-12-18T19:33:12.016968",
-  "total_rows": 19580,
+  "last_update": "2026-12-20T19:06:06.153958",
+  "total_rows": 19655,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-17 15:25:00+05:30"
+    "end": "2026-12-18 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:33:12.016974",
+    "last_validated": "2026-12-20T19:06:06.153963",
     "issues_count": 10,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:12:33.521571",
-      "rows_added": 150,
-      "total_rows": 10514,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T00:07:49.288780",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:33:12.016977",
       "rows_added": 150,
       "total_rows": 19580,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T19:06:06.153965",
+      "rows_added": 75,
+      "total_rows": 19655,
       "success": true
     }
   ]

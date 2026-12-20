@@ -2,25 +2,19 @@
   "symbol": "VEDL.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:19:00.969337",
-  "last_update": "2026-12-18T19:18:56.862620",
-  "total_rows": 43231,
+  "last_update": "2026-12-20T18:51:54.261226",
+  "total_rows": 43419,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-17 15:29:00+05:30"
+    "end": "2026-12-18 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:18:56.862626",
+    "last_validated": "2026-12-20T18:51:54.261232",
     "issues_count": 43,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T18:49:43.543351",
-      "rows_added": 188,
-      "total_rows": 19933,
-      "success": true
-    },
     {
       "timestamp": "2026-06-18T17:47:25.714726",
       "rows_added": 376,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:18:56.862628",
       "rows_added": 376,
       "total_rows": 43231,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T18:51:54.261235",
+      "rows_added": 188,
+      "total_rows": 43419,
       "success": true
     }
   ]

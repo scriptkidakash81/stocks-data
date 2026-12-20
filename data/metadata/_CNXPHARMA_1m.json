@@ -2,25 +2,19 @@
   "symbol": "^CNXPHARMA",
   "interval": "1m",
   "created_at": "2026-02-14T16:08:53.934112",
-  "last_update": "2026-12-18T19:34:08.298592",
-  "total_rows": 79451,
+  "last_update": "2026-12-20T19:07:02.405192",
+  "total_rows": 79826,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-17 15:29:00+05:30"
+    "end": "2026-12-18 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:34:08.298597",
+    "last_validated": "2026-12-20T19:07:02.405198",
     "issues_count": 12,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-18T17:59:28.795447",
-      "rows_added": 375,
-      "total_rows": 32612,
-      "success": true
-    },
     {
       "timestamp": "2026-06-20T16:13:55.587575",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:34:08.298599",
       "rows_added": 750,
       "total_rows": 79451,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T19:07:02.405201",
+      "rows_added": 375,
+      "total_rows": 79826,
       "success": true
     }
   ]

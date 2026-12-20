@@ -2,25 +2,19 @@
   "symbol": "BANDHANBNK.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:18:58.350078",
-  "last_update": "2026-12-18T19:18:52.463282",
-  "total_rows": 19590,
+  "last_update": "2026-12-20T18:51:49.850015",
+  "total_rows": 19665,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-17 15:25:00+05:30"
+    "end": "2026-12-18 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:18:52.463288",
+    "last_validated": "2026-12-20T18:51:49.850022",
     "issues_count": 8,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T18:49:40.052208",
-      "rows_added": 75,
-      "total_rows": 10215,
-      "success": true
-    },
     {
       "timestamp": "2026-06-18T17:47:20.740953",
       "rows_added": 150,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:18:52.463290",
       "rows_added": 150,
       "total_rows": 19590,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T18:51:49.850024",
+      "rows_added": 75,
+      "total_rows": 19665,
       "success": true
     }
   ]

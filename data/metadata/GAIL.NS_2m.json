@@ -2,25 +2,19 @@
   "symbol": "GAIL.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:18:54.951734",
-  "last_update": "2026-12-18T19:18:47.107987",
-  "total_rows": 43254,
+  "last_update": "2026-12-20T18:51:44.435336",
+  "total_rows": 43442,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-17 15:29:00+05:30"
+    "end": "2026-12-18 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-18T19:18:47.107991",
+    "last_validated": "2026-12-20T18:51:44.435342",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T18:49:35.717136",
-      "rows_added": 188,
-      "total_rows": 19954,
-      "success": true
-    },
     {
       "timestamp": "2026-06-18T17:47:16.084725",
       "rows_added": 376,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-18T19:18:47.107993",
       "rows_added": 376,
       "total_rows": 43254,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-20T18:51:44.435345",
+      "rows_added": 188,
+      "total_rows": 43442,
       "success": true
     }
   ]
