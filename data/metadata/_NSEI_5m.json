@@ -2,25 +2,19 @@
   "symbol": "^NSEI",
   "interval": "5m",
   "created_at": "2026-02-14T16:00:51.431292",
-  "last_update": "2026-12-20T19:06:29.757538",
-  "total_rows": 19778,
+  "last_update": "2026-12-22T00:16:37.293535",
+  "total_rows": 19853,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-18 15:25:00+05:30"
+    "end": "2026-12-21 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-20T19:06:29.757543",
+    "last_validated": "2026-12-22T00:16:37.293542",
     "issues_count": 3,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-23T00:08:08.680870",
-      "rows_added": 75,
-      "total_rows": 10557,
-      "success": true
-    },
     {
       "timestamp": "2026-06-24T16:47:29.733713",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-20T19:06:29.757546",
       "rows_added": 75,
       "total_rows": 19778,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-22T00:16:37.293544",
+      "rows_added": 75,
+      "total_rows": 19853,
       "success": true
     }
   ]

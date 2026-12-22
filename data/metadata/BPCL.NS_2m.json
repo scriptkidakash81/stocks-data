@@ -2,25 +2,19 @@
   "symbol": "BPCL.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:18:03.572120",
-  "last_update": "2026-12-20T18:50:51.384025",
-  "total_rows": 43439,
+  "last_update": "2026-12-22T00:01:20.949386",
+  "total_rows": 43627,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-18 15:29:00+05:30"
+    "end": "2026-12-21 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-20T18:50:51.384031",
+    "last_validated": "2026-12-22T00:01:20.949390",
     "issues_count": 44,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-18T17:46:30.981617",
-      "rows_added": 376,
-      "total_rows": 20331,
-      "success": true
-    },
     {
       "timestamp": "2026-06-20T16:01:55.269820",
       "rows_added": 376,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-20T18:50:51.384034",
       "rows_added": 188,
       "total_rows": 43439,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-22T00:01:20.949392",
+      "rows_added": 188,
+      "total_rows": 43627,
       "success": true
     }
   ]

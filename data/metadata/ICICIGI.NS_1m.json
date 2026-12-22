@@ -2,25 +2,19 @@
   "symbol": "ICICIGI.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:32:37.907779",
-  "last_update": "2026-12-20T18:57:18.465153",
-  "total_rows": 78608,
+  "last_update": "2026-12-22T00:08:03.353895",
+  "total_rows": 78977,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-18 15:29:00+05:30"
+    "end": "2026-12-21 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-20T18:57:18.465159",
+    "last_validated": "2026-12-22T00:08:03.353901",
     "issues_count": 46,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:04:44.598640",
-      "rows_added": 749,
-      "total_rows": 33368,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T17:09:33.301542",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-20T18:57:18.465162",
       "rows_added": 375,
       "total_rows": 78608,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-22T00:08:03.353903",
+      "rows_added": 369,
+      "total_rows": 78977,
       "success": true
     }
   ]
