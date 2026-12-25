@@ -2,25 +2,19 @@
   "symbol": "ACC.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:19:27.510776",
-  "last_update": "2026-12-23T20:26:34.308380",
-  "total_rows": 79320,
+  "last_update": "2026-12-25T20:13:56.935908",
+  "total_rows": 80058,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-22 15:29:00+05:30"
+    "end": "2026-12-24 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-23T20:26:34.308385",
-    "issues_count": 108,
+    "last_validated": "2026-12-25T20:13:56.935913",
+    "issues_count": 109,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-23T17:08:07.035757",
-      "rows_added": 351,
-      "total_rows": 33501,
-      "success": true
-    },
     {
       "timestamp": "2026-06-25T16:48:03.991052",
       "rows_added": 748,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-23T20:26:34.308387",
       "rows_added": 373,
       "total_rows": 79320,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:13:56.935916",
+      "rows_added": 738,
+      "total_rows": 80058,
       "success": true
     }
   ]

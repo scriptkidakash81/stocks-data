@@ -2,25 +2,19 @@
   "symbol": "INDUSINDBK.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:16:49.851575",
-  "last_update": "2026-12-23T20:21:16.342328",
-  "total_rows": 79501,
+  "last_update": "2026-12-25T20:08:39.667935",
+  "total_rows": 80251,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-22 15:29:00+05:30"
+    "end": "2026-12-24 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-23T20:21:16.342332",
+    "last_validated": "2026-12-25T20:08:39.667939",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:01:18.730019",
-      "rows_added": 750,
-      "total_rows": 33440,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T17:06:00.328118",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-23T20:21:16.342334",
       "rows_added": 375,
       "total_rows": 79501,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:08:39.667941",
+      "rows_added": 750,
+      "total_rows": 80251,
       "success": true
     }
   ]

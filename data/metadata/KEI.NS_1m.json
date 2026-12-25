@@ -2,25 +2,19 @@
   "symbol": "KEI.NS",
   "interval": "1m",
   "created_at": "2026-02-14T16:00:41.399251",
-  "last_update": "2026-12-23T20:36:39.797132",
-  "total_rows": 79484,
+  "last_update": "2026-12-25T20:24:05.769306",
+  "total_rows": 80234,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-22 15:29:00+05:30"
+    "end": "2026-12-24 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-23T20:36:39.797136",
+    "last_validated": "2026-12-25T20:24:05.769310",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-25T16:57:40.790789",
-      "rows_added": 375,
-      "total_rows": 34562,
-      "success": true
-    },
     {
       "timestamp": "2026-06-27T16:04:04.569735",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-23T20:36:39.797138",
       "rows_added": 375,
       "total_rows": 79484,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:24:05.769312",
+      "rows_added": 750,
+      "total_rows": 80234,
       "success": true
     }
   ]

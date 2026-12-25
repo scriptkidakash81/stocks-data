@@ -2,25 +2,19 @@
   "symbol": "^CNXMETAL",
   "interval": "1m",
   "created_at": "2026-02-14T16:09:02.956836",
-  "last_update": "2026-12-23T20:43:37.991356",
-  "total_rows": 80574,
+  "last_update": "2026-12-25T20:25:04.241632",
+  "total_rows": 81324,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-22 15:29:00+05:30"
+    "end": "2026-12-24 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-23T20:43:37.991361",
+    "last_validated": "2026-12-25T20:25:04.241637",
     "issues_count": 12,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-24T16:50:33.769082",
-      "rows_added": 375,
-      "total_rows": 34110,
-      "success": true
-    },
     {
       "timestamp": "2026-06-25T17:00:58.108049",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-23T20:43:37.991363",
       "rows_added": 375,
       "total_rows": 80574,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:25:04.241639",
+      "rows_added": 750,
+      "total_rows": 81324,
       "success": true
     }
   ]

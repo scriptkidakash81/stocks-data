@@ -2,25 +2,19 @@
   "symbol": "FEDERALBNK.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:32:36.329398",
-  "last_update": "2026-12-23T20:28:05.845020",
-  "total_rows": 6638,
+  "last_update": "2026-12-25T20:15:28.899860",
+  "total_rows": 6688,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-22 15:15:00+05:30"
+    "end": "2026-12-24 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-23T20:28:05.845025",
+    "last_validated": "2026-12-25T20:15:28.899864",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-25T16:49:28.567784",
-      "rows_added": 50,
-      "total_rows": 3581,
-      "success": true
-    },
     {
       "timestamp": "2026-06-27T15:55:49.153390",
       "rows_added": 25,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-23T20:28:05.845027",
       "rows_added": 25,
       "total_rows": 6638,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:15:28.899866",
+      "rows_added": 50,
+      "total_rows": 6688,
       "success": true
     }
   ]

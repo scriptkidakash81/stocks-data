@@ -2,25 +2,19 @@
   "symbol": "HDFCLIFE.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:18:46.136989",
-  "last_update": "2026-12-23T20:22:33.575161",
-  "total_rows": 6647,
+  "last_update": "2026-12-25T20:09:56.585146",
+  "total_rows": 6697,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-22 15:15:00+05:30"
+    "end": "2026-12-24 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-23T20:22:33.575166",
+    "last_validated": "2026-12-25T20:09:56.585151",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-23T17:07:10.805326",
-      "rows_added": 25,
-      "total_rows": 3531,
-      "success": true
-    },
     {
       "timestamp": "2026-06-25T16:47:06.533150",
       "rows_added": 50,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-23T20:22:33.575168",
       "rows_added": 25,
       "total_rows": 6647,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:09:56.585153",
+      "rows_added": 50,
+      "total_rows": 6697,
       "success": true
     }
   ]

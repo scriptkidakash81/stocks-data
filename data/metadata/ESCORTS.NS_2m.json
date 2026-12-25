@@ -2,25 +2,19 @@
   "symbol": "ESCORTS.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:37:46.341855",
-  "last_update": "2026-12-23T20:33:23.578517",
-  "total_rows": 44290,
+  "last_update": "2026-12-25T20:20:47.342208",
+  "total_rows": 44663,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-22 15:29:00+05:30"
+    "end": "2026-12-24 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-23T20:33:23.578522",
-    "issues_count": 12,
+    "last_validated": "2026-12-25T20:20:47.342214",
+    "issues_count": 13,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-25T16:54:39.995191",
-      "rows_added": 188,
-      "total_rows": 21259,
-      "success": true
-    },
     {
       "timestamp": "2026-06-27T16:01:01.780661",
       "rows_added": 188,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-23T20:33:23.578524",
       "rows_added": 188,
       "total_rows": 44290,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:20:47.342216",
+      "rows_added": 373,
+      "total_rows": 44663,
       "success": true
     }
   ]

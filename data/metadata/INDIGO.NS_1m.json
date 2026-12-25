@@ -2,25 +2,19 @@
   "symbol": "INDIGO.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:27:55.644845",
-  "last_update": "2026-12-23T20:27:10.315274",
-  "total_rows": 79490,
+  "last_update": "2026-12-25T20:14:33.074183",
+  "total_rows": 80240,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-22 15:29:00+05:30"
+    "end": "2026-12-24 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-23T20:27:10.315279",
+    "last_validated": "2026-12-25T20:14:33.074188",
     "issues_count": 43,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-23T17:08:40.112404",
-      "rows_added": 375,
-      "total_rows": 33816,
-      "success": true
-    },
     {
       "timestamp": "2026-06-25T16:48:37.198788",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-23T20:27:10.315282",
       "rows_added": 375,
       "total_rows": 79490,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-25T20:14:33.074191",
+      "rows_added": 750,
+      "total_rows": 80240,
       "success": true
     }
   ]
