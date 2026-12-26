@@ -2,25 +2,19 @@
   "symbol": "KOTAKBANK.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:10:35.752458",
-  "last_update": "2026-12-24T20:12:56.038823",
-  "total_rows": 44004,
+  "last_update": "2026-12-26T19:17:41.623465",
+  "total_rows": 44192,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-23 15:29:00+05:30"
+    "end": "2026-12-24 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-24T20:12:56.038828",
+    "last_validated": "2026-12-26T19:17:41.623473",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-16T18:46:41.975046",
-      "rows_added": 188,
-      "total_rows": 19955,
-      "success": true
-    },
     {
       "timestamp": "2026-06-18T17:44:19.062563",
       "rows_added": 376,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-24T20:12:56.038831",
       "rows_added": 376,
       "total_rows": 44004,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-26T19:17:41.623477",
+      "rows_added": 188,
+      "total_rows": 44192,
       "success": true
     }
   ]
