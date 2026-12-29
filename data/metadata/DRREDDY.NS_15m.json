@@ -2,25 +2,19 @@
   "symbol": "DRREDDY.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:17:09.832987",
-  "last_update": "2026-12-25T20:08:45.784979",
-  "total_rows": 6695,
+  "last_update": "2026-12-29T00:10:41.429932",
+  "total_rows": 6720,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-24 15:15:00+05:30"
+    "end": "2026-12-28 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-25T20:08:45.784983",
+    "last_validated": "2026-12-29T00:10:41.429937",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-23T17:06:05.873016",
-      "rows_added": 25,
-      "total_rows": 3531,
-      "success": true
-    },
     {
       "timestamp": "2026-06-25T16:46:01.103243",
       "rows_added": 50,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-25T20:08:45.784985",
       "rows_added": 50,
       "total_rows": 6695,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-29T00:10:41.429939",
+      "rows_added": 25,
+      "total_rows": 6720,
       "success": true
     }
   ]

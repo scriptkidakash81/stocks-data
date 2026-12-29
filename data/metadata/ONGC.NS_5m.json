@@ -2,25 +2,19 @@
   "symbol": "ONGC.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:15:53.671046",
-  "last_update": "2026-12-26T19:19:31.844652",
-  "total_rows": 19969,
+  "last_update": "2026-12-29T00:10:16.395472",
+  "total_rows": 20044,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-24 15:25:00+05:30"
+    "end": "2026-12-28 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-26T19:19:31.844657",
+    "last_validated": "2026-12-29T00:10:16.395477",
     "issues_count": 8,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:01:04.083774",
-      "rows_added": 150,
-      "total_rows": 10514,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T17:05:44.846060",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-26T19:19:31.844660",
       "rows_added": 75,
       "total_rows": 19969,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-29T00:10:16.395479",
+      "rows_added": 75,
+      "total_rows": 20044,
       "success": true
     }
   ]

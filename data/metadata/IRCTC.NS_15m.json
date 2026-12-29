@@ -2,25 +2,19 @@
   "symbol": "IRCTC.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:32:51.618271",
-  "last_update": "2026-12-25T20:15:51.726727",
-  "total_rows": 6706,
+  "last_update": "2026-12-29T00:18:45.674280",
+  "total_rows": 6731,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-24 15:15:00+05:30"
+    "end": "2026-12-28 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-25T20:15:51.726731",
+    "last_validated": "2026-12-29T00:18:45.674286",
     "issues_count": 1,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-27T15:56:10.299428",
-      "rows_added": 25,
-      "total_rows": 3606,
-      "success": true
-    },
     {
       "timestamp": "2026-06-30T16:46:42.309898",
       "rows_added": 25,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-25T20:15:51.726732",
       "rows_added": 50,
       "total_rows": 6706,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-29T00:18:45.674288",
+      "rows_added": 25,
+      "total_rows": 6731,
       "success": true
     }
   ]

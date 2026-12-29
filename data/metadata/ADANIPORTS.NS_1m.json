@@ -2,25 +2,19 @@
   "symbol": "ADANIPORTS.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:11:11.609811",
-  "last_update": "2026-12-26T19:18:49.101507",
-  "total_rows": 80251,
+  "last_update": "2026-12-29T00:09:39.891800",
+  "total_rows": 80626,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-24 15:29:00+05:30"
+    "end": "2026-12-28 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-26T19:18:49.101512",
+    "last_validated": "2026-12-29T00:09:39.891806",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:00:35.041131",
-      "rows_added": 750,
-      "total_rows": 33441,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T17:05:14.667196",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-26T19:18:49.101514",
       "rows_added": 375,
       "total_rows": 80251,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-29T00:09:39.891809",
+      "rows_added": 375,
+      "total_rows": 80626,
       "success": true
     }
   ]

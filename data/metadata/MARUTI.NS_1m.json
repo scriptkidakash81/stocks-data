@@ -2,25 +2,19 @@
   "symbol": "MARUTI.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:10:53.563912",
-  "last_update": "2026-12-26T19:18:14.775032",
-  "total_rows": 80249,
+  "last_update": "2026-12-29T00:09:10.683414",
+  "total_rows": 80624,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-24 15:29:00+05:30"
+    "end": "2026-12-28 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-26T19:18:14.775041",
+    "last_validated": "2026-12-29T00:09:10.683419",
     "issues_count": 43,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-20T16:00:11.426923",
-      "rows_added": 750,
-      "total_rows": 33441,
-      "success": true
-    },
     {
       "timestamp": "2026-06-23T17:04:49.764186",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-26T19:18:14.775044",
       "rows_added": 375,
       "total_rows": 80249,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-29T00:09:10.683421",
+      "rows_added": 375,
+      "total_rows": 80624,
       "success": true
     }
   ]
