@@ -2,25 +2,19 @@
   "symbol": "CLEAN.NS",
   "interval": "1d",
   "created_at": "2026-02-14T16:00:49.749756",
-  "last_update": "2026-12-29T00:27:33.988395",
-  "total_rows": 1345,
+  "last_update": "2026-12-31T00:00:50.212792",
+  "total_rows": 1347,
   "date_range": {
     "start": "2021-07-19 00:00:00+05:30",
-    "end": "2026-12-28 00:00:00+05:30"
+    "end": "2026-12-30 00:00:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-29T00:27:33.988401",
+    "last_validated": "2026-12-31T00:00:50.212797",
     "issues_count": 6,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-30T16:54:45.678328",
-      "rows_added": 2,
-      "total_rows": 1222,
-      "success": true
-    },
     {
       "timestamp": "2026-07-01T16:59:38.975046",
       "rows_added": 1,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-29T00:27:33.988404",
       "rows_added": 1,
       "total_rows": 1345,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-31T00:00:50.212799",
+      "rows_added": 2,
+      "total_rows": 1347,
       "success": true
     }
   ]

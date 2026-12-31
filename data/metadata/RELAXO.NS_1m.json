@@ -2,25 +2,19 @@
   "symbol": "RELAXO.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:48:00.234546",
-  "last_update": "2026-12-29T00:26:24.344328",
-  "total_rows": 73388,
+  "last_update": "2026-12-30T23:59:42.859533",
+  "total_rows": 73700,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-28 15:29:00+05:30"
+    "end": "2026-12-29 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-29T00:26:24.344334",
-    "issues_count": 1357,
+    "last_validated": "2026-12-30T23:59:42.859537",
+    "issues_count": 1372,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-30T16:53:44.657656",
-      "rows_added": 375,
-      "total_rows": 31637,
-      "success": true
-    },
     {
       "timestamp": "2026-07-01T16:58:40.020747",
       "rows_added": 366,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-29T00:26:24.344337",
       "rows_added": 301,
       "total_rows": 73388,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-30T23:59:42.859539",
+      "rows_added": 312,
+      "total_rows": 73700,
       "success": true
     }
   ]

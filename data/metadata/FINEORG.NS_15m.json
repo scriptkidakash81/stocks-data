@@ -2,25 +2,19 @@
   "symbol": "FINEORG.NS",
   "interval": "15m",
   "created_at": "2026-02-14T16:00:45.791395",
-  "last_update": "2026-12-29T00:27:28.298611",
-  "total_rows": 6730,
+  "last_update": "2026-12-31T00:00:44.608702",
+  "total_rows": 6780,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-28 15:15:00+05:30"
+    "end": "2026-12-30 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-29T00:27:28.298617",
+    "last_validated": "2026-12-31T00:00:44.608708",
     "issues_count": 1,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-30T16:54:40.608273",
-      "rows_added": 25,
-      "total_rows": 3630,
-      "success": true
-    },
     {
       "timestamp": "2026-07-01T16:59:34.005926",
       "rows_added": 25,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-29T00:27:28.298619",
       "rows_added": 25,
       "total_rows": 6730,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-31T00:00:44.608710",
+      "rows_added": 50,
+      "total_rows": 6780,
       "success": true
     }
   ]

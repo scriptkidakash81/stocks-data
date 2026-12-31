@@ -2,15 +2,15 @@
   "symbol": "^CNXSC",
   "interval": "1d",
   "created_at": "2026-12-18T19:34:00.971892",
-  "last_update": "2026-12-29T00:28:03.091438",
-  "total_rows": 4,
+  "last_update": "2026-12-31T00:01:18.404028",
+  "total_rows": 5,
   "date_range": {
     "start": "2026-12-18 00:00:00+05:30",
-    "end": "2026-12-28 00:00:00+05:30"
+    "end": "2026-12-30 00:00:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-29T00:28:03.091443",
+    "last_validated": "2026-12-31T00:01:18.404032",
     "issues_count": 1,
     "validation_details": {}
   },
@@ -43,6 +43,12 @@
       "timestamp": "2026-12-29T00:28:03.091446",
       "rows_added": 1,
       "total_rows": 4,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-31T00:01:18.404034",
+      "rows_added": 1,
+      "total_rows": 5,
       "success": true
     }
   ]

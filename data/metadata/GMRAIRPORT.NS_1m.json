@@ -2,25 +2,19 @@
   "symbol": "GMRAIRPORT.NS",
   "interval": "1m",
   "created_at": "2026-02-14T18:25:03.594373",
-  "last_update": "2026-12-29T00:26:38.918769",
-  "total_rows": 80619,
+  "last_update": "2026-12-30T23:59:56.924777",
+  "total_rows": 80994,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-28 15:29:00+05:30"
+    "end": "2026-12-29 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-29T00:26:38.918775",
+    "last_validated": "2026-12-30T23:59:56.924785",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-30T16:53:57.033368",
-      "rows_added": 375,
-      "total_rows": 35316,
-      "success": true
-    },
     {
       "timestamp": "2026-07-01T16:58:52.242261",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-29T00:26:38.918778",
       "rows_added": 375,
       "total_rows": 80619,
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-30T23:59:56.924787",
+      "rows_added": 375,
+      "total_rows": 80994,
       "success": true
     }
   ]
