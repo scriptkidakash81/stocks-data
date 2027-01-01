@@ -2,25 +2,19 @@
   "symbol": "SHRIRAMFIN.NS",
   "interval": "5m",
   "created_at": "2026-02-14T18:11:51.580257",
-  "last_update": "2026-12-31T00:00:07.809083",
-  "total_rows": 20190,
+  "last_update": "2027-01-01T21:57:02.128401",
+  "total_rows": 20265,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-30 15:25:00+05:30"
+    "end": "2026-12-31 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-31T00:00:07.809086",
+    "last_validated": "2027-01-01T21:57:02.128407",
     "issues_count": 11,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-07-01T16:59:01.730916",
-      "rows_added": 75,
-      "total_rows": 10965,
-      "success": true
-    },
     {
       "timestamp": "2026-07-03T16:24:39.638496",
       "rows_added": 150,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-31T00:00:07.809092",
       "rows_added": 150,
       "total_rows": 20190,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:57:02.128409",
+      "rows_added": 75,
+      "total_rows": 20265,
       "success": true
     }
   ]

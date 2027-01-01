@@ -2,25 +2,19 @@
   "symbol": "^NSMIDCP",
   "interval": "1m",
   "created_at": "2026-02-14T18:25:48.887873",
-  "last_update": "2026-12-31T00:02:12.233840",
-  "total_rows": 82451,
+  "last_update": "2027-01-01T22:00:16.346192",
+  "total_rows": 82826,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-30 15:29:00+05:30"
+    "end": "2026-12-31 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-31T00:02:12.233846",
+    "last_validated": "2027-01-01T22:00:16.346198",
     "issues_count": 12,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-30T17:02:36.370766",
-      "rows_added": 375,
-      "total_rows": 35237,
-      "success": true
-    },
     {
       "timestamp": "2026-07-01T17:07:27.185729",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-31T00:02:12.233848",
       "rows_added": 750,
       "total_rows": 82451,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T22:00:16.346199",
+      "rows_added": 375,
+      "total_rows": 82826,
       "success": true
     }
   ]

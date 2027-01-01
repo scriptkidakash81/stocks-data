@@ -2,25 +2,19 @@
   "symbol": "SBIN.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:10:29.024224",
-  "last_update": "2026-12-30T23:43:01.471274",
-  "total_rows": 81006,
+  "last_update": "2027-01-01T21:40:03.465360",
+  "total_rows": 81756,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-29 15:29:00+05:30"
+    "end": "2026-12-31 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-30T23:43:01.471279",
+    "last_validated": "2027-01-01T21:40:03.465364",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-23T17:04:16.955038",
-      "rows_added": 375,
-      "total_rows": 33816,
-      "success": true
-    },
     {
       "timestamp": "2026-06-25T16:44:11.216304",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-30T23:43:01.471281",
       "rows_added": 375,
       "total_rows": 81006,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:40:03.465366",
+      "rows_added": 750,
+      "total_rows": 81756,
       "success": true
     }
   ]

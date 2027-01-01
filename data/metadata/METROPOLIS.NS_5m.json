@@ -2,25 +2,19 @@
   "symbol": "METROPOLIS.NS",
   "interval": "5m",
   "created_at": "2026-02-14T16:00:33.420785",
-  "last_update": "2026-12-31T00:00:26.339754",
-  "total_rows": 20249,
+  "last_update": "2027-01-01T21:57:20.305447",
+  "total_rows": 20324,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-30 15:25:00+05:30"
+    "end": "2026-12-31 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-31T00:00:26.339765",
+    "last_validated": "2027-01-01T21:57:20.305453",
     "issues_count": 14,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-07-01T16:59:17.995288",
-      "rows_added": 75,
-      "total_rows": 10882,
-      "success": true
-    },
     {
       "timestamp": "2026-07-03T16:24:55.981711",
       "rows_added": 150,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-31T00:00:26.339768",
       "rows_added": 150,
       "total_rows": 20249,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:57:20.305455",
+      "rows_added": 75,
+      "total_rows": 20324,
       "success": true
     }
   ]

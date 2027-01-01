@@ -2,25 +2,19 @@
   "symbol": "POWERGRID.NS",
   "interval": "5m",
   "created_at": "2026-02-14T15:15:29.269796",
-  "last_update": "2026-12-30T23:44:22.055123",
-  "total_rows": 20114,
+  "last_update": "2027-01-01T21:41:22.468341",
+  "total_rows": 20264,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-29 15:25:00+05:30"
+    "end": "2026-12-31 15:25:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-30T23:44:22.055127",
+    "last_validated": "2027-01-01T21:41:22.468346",
     "issues_count": 11,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-25T16:45:23.828461",
-      "rows_added": 150,
-      "total_rows": 10739,
-      "success": true
-    },
     {
       "timestamp": "2026-06-27T15:51:41.948206",
       "rows_added": 75,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-30T23:44:22.055129",
       "rows_added": 75,
       "total_rows": 20114,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:41:22.468348",
+      "rows_added": 150,
+      "total_rows": 20264,
       "success": true
     }
   ]

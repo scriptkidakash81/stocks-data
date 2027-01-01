@@ -2,25 +2,19 @@
   "symbol": "POLYCAB.NS",
   "interval": "1m",
   "created_at": "2026-02-14T16:00:38.387231",
-  "last_update": "2026-12-31T00:00:34.233582",
-  "total_rows": 81374,
+  "last_update": "2027-01-01T21:57:28.014280",
+  "total_rows": 81749,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-30 15:29:00+05:30"
+    "end": "2026-12-31 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-31T00:00:34.233586",
+    "last_validated": "2027-01-01T21:57:28.014285",
     "issues_count": 43,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-07-01T16:59:24.851724",
-      "rows_added": 375,
-      "total_rows": 35689,
-      "success": true
-    },
     {
       "timestamp": "2026-07-03T16:25:02.911596",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-31T00:00:34.233588",
       "rows_added": 750,
       "total_rows": 81374,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:57:28.014287",
+      "rows_added": 375,
+      "total_rows": 81749,
       "success": true
     }
   ]

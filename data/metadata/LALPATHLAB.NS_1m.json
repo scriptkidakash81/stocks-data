@@ -2,25 +2,19 @@
   "symbol": "LALPATHLAB.NS",
   "interval": "1m",
   "created_at": "2026-02-14T16:00:29.255888",
-  "last_update": "2026-12-31T00:00:20.290383",
-  "total_rows": 82397,
+  "last_update": "2027-01-01T21:57:14.367898",
+  "total_rows": 82772,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-30 15:29:00+05:30"
+    "end": "2026-12-31 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-31T00:00:20.290387",
+    "last_validated": "2027-01-01T21:57:14.367903",
     "issues_count": 15,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-07-01T16:59:12.792954",
-      "rows_added": 375,
-      "total_rows": 35603,
-      "success": true
-    },
     {
       "timestamp": "2026-07-03T16:24:50.710189",
       "rows_added": 747,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-31T00:00:20.290389",
       "rows_added": 747,
       "total_rows": 82397,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:57:14.367905",
+      "rows_added": 375,
+      "total_rows": 82772,
       "success": true
     }
   ]

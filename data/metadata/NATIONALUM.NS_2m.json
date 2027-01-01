@@ -2,25 +2,19 @@
   "symbol": "NATIONALUM.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:33:14.897215",
-  "last_update": "2026-12-30T23:52:53.572924",
-  "total_rows": 44567,
+  "last_update": "2027-01-01T21:49:50.724097",
+  "total_rows": 44943,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-29 15:29:00+05:30"
+    "end": "2026-12-31 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-30T23:52:53.572928",
+    "last_validated": "2027-01-01T21:49:50.724103",
     "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-07-01T16:52:12.997959",
-      "rows_added": 188,
-      "total_rows": 21834,
-      "success": true
-    },
     {
       "timestamp": "2026-07-03T16:17:49.562877",
       "rows_added": 376,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-30T23:52:53.572930",
       "rows_added": 188,
       "total_rows": 44567,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:49:50.724106",
+      "rows_added": 376,
+      "total_rows": 44943,
       "success": true
     }
   ]

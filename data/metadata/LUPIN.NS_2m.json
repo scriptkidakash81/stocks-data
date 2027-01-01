@@ -2,25 +2,19 @@
   "symbol": "LUPIN.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:32:02.496292",
-  "last_update": "2026-12-30T23:51:02.288186",
-  "total_rows": 44560,
+  "last_update": "2027-01-01T21:48:00.867208",
+  "total_rows": 44936,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-29 15:29:00+05:30"
+    "end": "2026-12-31 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-30T23:51:02.288191",
+    "last_validated": "2027-01-01T21:48:00.867212",
     "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-30T16:45:35.816513",
-      "rows_added": 188,
-      "total_rows": 21646,
-      "success": true
-    },
     {
       "timestamp": "2026-07-01T16:50:33.709650",
       "rows_added": 188,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-30T23:51:02.288194",
       "rows_added": 188,
       "total_rows": 44560,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:48:00.867214",
+      "rows_added": 376,
+      "total_rows": 44936,
       "success": true
     }
   ]

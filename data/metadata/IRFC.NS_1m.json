@@ -2,25 +2,19 @@
   "symbol": "IRFC.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:43:13.685076",
-  "last_update": "2026-12-30T23:59:05.945473",
-  "total_rows": 81010,
+  "last_update": "2027-01-01T21:56:00.804797",
+  "total_rows": 81760,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-29 15:29:00+05:30"
+    "end": "2026-12-31 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-30T23:59:05.945477",
+    "last_validated": "2027-01-01T21:56:00.804801",
     "issues_count": 42,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-07-01T16:58:07.555547",
-      "rows_added": 375,
-      "total_rows": 35691,
-      "success": true
-    },
     {
       "timestamp": "2026-07-03T16:23:45.023815",
       "rows_added": 750,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-30T23:59:05.945479",
       "rows_added": 375,
       "total_rows": 81010,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:56:00.804803",
+      "rows_added": 750,
+      "total_rows": 81760,
       "success": true
     }
   ]

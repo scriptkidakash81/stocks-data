@@ -2,25 +2,19 @@
   "symbol": "APOLLOHOSP.NS",
   "interval": "1m",
   "created_at": "2026-02-14T15:18:13.335440",
-  "last_update": "2026-12-30T23:45:48.284482",
-  "total_rows": 80990,
+  "last_update": "2027-01-01T21:42:47.593163",
+  "total_rows": 81740,
   "date_range": {
     "start": "2026-02-05 09:15:00+05:30",
-    "end": "2026-12-29 15:29:00+05:30"
+    "end": "2026-12-31 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-30T23:45:48.284486",
+    "last_validated": "2027-01-01T21:42:47.593167",
     "issues_count": 43,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-30T16:43:36.880134",
-      "rows_added": 375,
-      "total_rows": 35315,
-      "success": true
-    },
     {
       "timestamp": "2026-07-01T16:48:32.797124",
       "rows_added": 375,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-30T23:45:48.284487",
       "rows_added": 375,
       "total_rows": 80990,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:42:47.593169",
+      "rows_added": 750,
+      "total_rows": 81740,
       "success": true
     }
   ]

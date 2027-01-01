@@ -2,25 +2,19 @@
   "symbol": "CIPLA.NS",
   "interval": "15m",
   "created_at": "2026-02-14T15:17:23.804202",
-  "last_update": "2026-12-30T23:45:08.683578",
-  "total_rows": 6742,
+  "last_update": "2027-01-01T21:42:08.649197",
+  "total_rows": 6792,
   "date_range": {
     "start": "2025-11-20 09:15:00+05:30",
-    "end": "2026-12-29 15:15:00+05:30"
+    "end": "2026-12-31 15:15:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-30T23:45:08.683583",
+    "last_validated": "2027-01-01T21:42:08.649202",
     "issues_count": 2,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-06-27T15:52:24.460536",
-      "rows_added": 25,
-      "total_rows": 3607,
-      "success": true
-    },
     {
       "timestamp": "2026-06-30T16:43:01.254611",
       "rows_added": 25,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-30T23:45:08.683584",
       "rows_added": 25,
       "total_rows": 6742,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:42:08.649204",
+      "rows_added": 50,
+      "total_rows": 6792,
       "success": true
     }
   ]

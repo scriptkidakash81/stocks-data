@@ -2,25 +2,19 @@
   "symbol": "PETRONET.NS",
   "interval": "2m",
   "created_at": "2026-02-14T15:43:08.098862",
-  "last_update": "2026-12-30T23:59:02.157880",
-  "total_rows": 44565,
+  "last_update": "2027-01-01T21:55:57.089106",
+  "total_rows": 44941,
   "date_range": {
     "start": "2026-01-02 09:15:00+05:30",
-    "end": "2026-12-29 15:29:00+05:30"
+    "end": "2026-12-31 15:29:00+05:30"
   },
   "data_quality": {
     "status": "passed",
-    "last_validated": "2026-12-30T23:59:02.157884",
+    "last_validated": "2027-01-01T21:55:57.089111",
     "issues_count": 41,
     "validation_details": {}
   },
   "download_history": [
-    {
-      "timestamp": "2026-07-01T16:58:04.248633",
-      "rows_added": 188,
-      "total_rows": 21834,
-      "success": true
-    },
     {
       "timestamp": "2026-07-03T16:23:41.685973",
       "rows_added": 376,
@@ -613,6 +607,12 @@
       "timestamp": "2026-12-30T23:59:02.157886",
       "rows_added": 188,
       "total_rows": 44565,
+      "success": true
+    },
+    {
+      "timestamp": "2027-01-01T21:55:57.089114",
+      "rows_added": 376,
+      "total_rows": 44941,
       "success": true
     }
   ]
